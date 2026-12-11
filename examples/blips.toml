@@ -1,0 +1,15 @@
+resource = "my_blips"
+
+[[blips]]
+label = "Legion Garage"
+coords = [215.8, -810.1, 30.7]
+sprite = "garage"
+color = 3
+short_range = true
+
+[[blips]]
+label = "Pillbox Hospital"
+coords = [307.2, -595.3, 43.3]
+sprite = 61
+color = 1
+scale = 0.9
