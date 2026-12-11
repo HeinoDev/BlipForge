@@ -1,14 +1,10 @@
-mod catalog;
-mod config;
-
-use std::fs;
-use std::path::{Path, PathBuf};
+use std::path::PathBuf;
 use std::process::ExitCode;
 
-use anyhow::{Context, Result};
+use anyhow::Result;
 use clap::{Parser, Subcommand};
 
-use config::Config;
+use blipforge::{Config, catalog};
 
 #[derive(Parser)]
 #[command(version, about = "Find FiveM blips and export map resources")]
@@ -49,17 +45,13 @@ fn main() -> ExitCode {
 fn run(command: Command) -> Result<()> {
     match command {
         Command::Search { query } => {
-            let query = catalog::normalize(&query);
-            anyhow::ensure!(!query.is_empty(), "enter a sprite name or ID");
-            let id = query.parse::<u16>().ok();
+            anyhow::ensure!(!query.trim().is_empty(), "enter a sprite name or ID");
             let mut found = false;
-            for (sprite_id, name) in catalog::sprites() {
-                if id == Some(sprite_id) || (id.is_none() && name.contains(&query)) {
-                    println!("{sprite_id}\t{name}");
-                    found = true;
-                }
+            for sprite in catalog::search(&query) {
+                println!("{}\t{}", sprite.id, sprite.name);
+                found = true;
             }
-            anyhow::ensure!(found, "no sprites match {query:?}");
+            anyhow::ensure!(found, "no sprites match {:?}", catalog::normalize(&query));
         }
         Command::Check { config } => {
             let config = Config::read(&config)?;
@@ -68,34 +60,13 @@ fn run(command: Command) -> Result<()> {
         }
         Command::Export { config, out } => {
             let config = Config::read(&config)?;
-            let client = config.render_client()?;
-            let path = out.join(&config.resource);
-            export(&path, &client)?;
+            let path = config.export(&out)?;
             println!(
                 "Exported {} blip(s) to {}",
                 config.blips.len(),
                 path.display()
             );
             println!("ensure {}", config.resource);
-        }
-    }
-    Ok(())
-}
-
-fn export(path: &Path, client: &str) -> Result<()> {
-    fs::create_dir(path).with_context(|| format!("could not create {}", path.display()))?;
-    let files = [
-        ("client.lua", client),
-        ("fxmanifest.lua", include_str!("fxmanifest.lua")),
-    ];
-    for (index, (name, contents)) in files.iter().enumerate() {
-        let file = path.join(name);
-        if let Err(error) = fs::write(&file, contents) {
-            for (name, _) in &files[..=index] {
-                let _ = fs::remove_file(path.join(name));
-            }
-            let _ = fs::remove_dir(path);
-            return Err(error).with_context(|| format!("could not write {}", file.display()));
         }
     }
     Ok(())

@@ -1,8 +1,22 @@
 # BlipForge
 
-Find FiveM map sprites and turn a TOML file into a standalone blip resource.
+Place and edit FiveM map blips, search sprites, and export a standalone resource.
 
-## Install
+## Desktop editor
+
+Download the Windows editor from [GitHub Releases](https://github.com/HeinoDev/BlipForge/releases/latest), or run it from the checkout.
+
+```sh
+cargo run --locked --features desktop --bin blipforge-editor
+```
+
+Click the map to add a blip, drag to pan, and scroll to zoom. Select a blip to edit its label, sprite, color, and coordinates. Click **Move on map** to reposition it while keeping its elevation. The map supplies X and Y. Set Z using the elevation from in-game coordinates.
+
+Use **Save TOML** to keep an editable project or **Open TOML** to load an existing CLI config. Choose **Export resource** and select your server's `resources` folder, then add `ensure my_blips` to `server.cfg` using the resource name shown by the editor.
+
+The editor loads the [GTA V road map](https://github.com/Rendererrr/gtaDiscoveryApi#world-map-domain) and [FiveM sprite previews](https://docs.fivem.net/docs/game-references/blips/) over HTTPS. The sprite catalog, coordinate grid, project files, and resource export work offline.
+
+## Install the CLI
 
 With Rust and Cargo installed, run this from the checkout.
 

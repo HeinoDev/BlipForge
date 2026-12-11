@@ -1,36 +1,36 @@
 use std::fmt::Write;
 use std::fs;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 use anyhow::{Context, Result, ensure};
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 
 use crate::catalog;
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 pub struct Config {
     pub resource: String,
     pub blips: Vec<Blip>,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 pub struct Blip {
-    label: String,
-    coords: [f32; 3],
-    sprite: Sprite,
+    pub label: String,
+    pub coords: [f32; 3],
+    pub sprite: Sprite,
     #[serde(default)]
-    color: u8,
+    pub color: u8,
     #[serde(default = "default_scale")]
-    scale: f32,
+    pub scale: f32,
     #[serde(default)]
-    short_range: bool,
+    pub short_range: bool,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Serialize)]
 #[serde(untagged)]
-enum Sprite {
+pub enum Sprite {
     Id(u16),
     Name(String),
 }
@@ -75,9 +75,41 @@ impl Config {
         lua.push_str(include_str!("client.lua"));
         Ok(lua)
     }
+
+    pub fn export(&self, parent: &Path) -> Result<PathBuf> {
+        let client = self.render_client()?;
+        let path = parent.join(&self.resource);
+        fs::create_dir(&path).with_context(|| format!("could not create {}", path.display()))?;
+        let files = [
+            ("client.lua", client.as_str()),
+            ("fxmanifest.lua", include_str!("fxmanifest.lua")),
+        ];
+        for (index, (name, contents)) in files.iter().enumerate() {
+            let file = path.join(name);
+            if let Err(error) = fs::write(&file, contents) {
+                for (name, _) in &files[..=index] {
+                    let _ = fs::remove_file(path.join(name));
+                }
+                let _ = fs::remove_dir(&path);
+                return Err(error).with_context(|| format!("could not write {}", file.display()));
+            }
+        }
+        Ok(path)
+    }
 }
 
 impl Blip {
+    pub fn new(label: String, coords: [f32; 3]) -> Self {
+        Self {
+            label,
+            coords,
+            sprite: Sprite::Id(1),
+            color: 0,
+            scale: default_scale(),
+            short_range: false,
+        }
+    }
+
     fn write_lua(&self, lua: &mut String) -> Result<()> {
         ensure!(
             !self.label.trim().is_empty() && !self.label.chars().any(char::is_control),
@@ -106,29 +138,29 @@ impl Blip {
 }
 
 impl Sprite {
-    fn resolve(&self) -> Result<u16> {
+    pub fn resolve(&self) -> Result<u16> {
         match self {
             Self::Id(id) => {
                 ensure!(
-                    catalog::sprites().any(|(sprite, _)| sprite == *id),
+                    catalog::sprites().any(|sprite| sprite.id == *id),
                     "unknown sprite ID {id}"
                 );
                 Ok(*id)
             }
             Self::Name(name) => {
                 let normalized = catalog::normalize(name);
-                let mut matches = catalog::sprites().filter(|(_, sprite)| {
-                    *sprite == normalized
-                        || sprite.strip_prefix("radar_") == Some(normalized.as_str())
+                let mut matches = catalog::sprites().filter(|sprite| {
+                    sprite.name == normalized
+                        || sprite.name.strip_prefix("radar_") == Some(normalized.as_str())
                 });
-                let (id, _) = matches
+                let sprite = matches
                     .next()
                     .with_context(|| format!("unknown sprite {name:?}"))?;
                 ensure!(
                     matches.next().is_none(),
                     "sprite {name:?} is ambiguous, use its numeric ID"
                 );
-                Ok(id)
+                Ok(sprite.id)
             }
         }
     }

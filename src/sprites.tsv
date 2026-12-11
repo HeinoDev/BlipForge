@@ -1,966 +1,966 @@
-0	radar_higher
-1	radar_level
-2	radar_lower
-3	radar_police_ped
-4	radar_wanted_radius
-5	radar_area_blip
-6	radar_centre
-7	radar_north
-8	radar_waypoint
-9	radar_radius_blip
-10	radar_radius_outline_blip
-11	radar_weapon_higher
-12	radar_weapon_lower
-13	radar_higher_ai
-14	radar_lower_ai
-15	radar_police_heli_spin
-16	radar_police_plane_move
-17	radar_numbered_1
-18	radar_numbered_2
-19	radar_numbered_3
-20	radar_numbered_4
-21	radar_numbered_5
-22	radar_numbered_6
-23	radar_numbered_7
-24	radar_numbered_8
-25	radar_numbered_9
-26	radar_numbered_10
-27	radar_mp_crew
-28	radar_mp_friendlies
-29	radar_empty
-30	radar_empty
-31	radar_empty
-32	radar_script_objective
-33	radar_empty
-34	radar_empty
-35	radar_station
-36	radar_cable_car
-37	radar_activities
-38	radar_raceflag
-39	radar_fire
-40	radar_safehouse
-41	radar_police
-42	radar_police_chase
-43	radar_police_heli
-44	radar_bomb_a
-45	radar_bomb_b
-46	radar_bomb_c
-47	radar_snitch
-48	radar_planning_locations
-49	radar_crim_arrest
-50	radar_crim_carsteal
-51	radar_crim_drugs
-52	radar_crim_holdups
-53	radar_crim_pimping
-54	radar_crim_player
-55	radar_fence
-56	radar_cop_patrol
-57	radar_cop_player
-58	radar_crim_wanted
-59	radar_heist
-60	radar_police_station
-61	radar_hospital
-62	radar_assassins_mark
-63	radar_elevator
-64	radar_helicopter
-65	radar_joyriders
-66	radar_random_character
-67	radar_security_van
-68	radar_tow_truck
-69	radar_drive_thru
-70	radar_illegal_parking
-71	radar_barber
-72	radar_car_mod_shop
-73	radar_clothes_store
-74	radar_gym
-75	radar_tattoo
-76	radar_armenian_family
-77	radar_lester_family
-78	radar_michael_family
-79	radar_trevor_family
-80	radar_jewelry_heist
-81	radar_drag_race
-82	radar_drag_race_finish
-83	radar_car_carrier
-84	radar_rampage
-85	radar_vinewood_tours
-86	radar_lamar_family
-87	radar_taco_van
-88	radar_franklin_family
-89	radar_chinese_strand
-90	radar_flight_school
-91	radar_eye_sky
-92	radar_air_hockey
-93	radar_bar
-94	radar_base_jump
-95	radar_basketball
-96	radar_biolab_heist
-97	radar_bowling
-98	radar_burger_shot
-99	radar_cabaret_club
-100	radar_car_wash
-101	radar_cluckin_bell
-102	radar_comedy_club
-103	radar_darts
-104	radar_docks_heist
-105	radar_fbi_heist
-106	radar_fbi_officers_strand
-107	radar_finale_bank_heist
-108	radar_financier_strand
-109	radar_golf
-110	radar_gun_shop
-111	radar_internet_cafe
-112	radar_michael_family_exile
-113	radar_nice_house_heist
-114	radar_random_female
-115	radar_random_male
-116	radar_repo
-117	radar_restaurant
-118	radar_rural_bank_heist
-119	radar_shooting_range
-120	radar_solomon_strand
-121	radar_strip_club
-122	radar_tennis
-123	radar_trevor_family_exile
-124	radar_michael_trevor_family
-125	radar_vehicle_spawn
-126	radar_triathlon
-127	radar_off_road_racing
-128	radar_gang_cops
-129	radar_gang_mexicans
-130	radar_gang_bikers
-131	radar_gang_families
-132	radar_gang_professionals
-133	radar_snitch_red
-134	radar_crim_cuff_keys
-135	radar_cinema
-136	radar_music_venue
-137	radar_police_station_blue
-138	radar_airport
-139	radar_crim_saved_vehicle
-140	radar_weed_stash
-141	radar_hunting
-142	radar_pool
-143	radar_objective_blue
-144	radar_objective_green
-145	radar_objective_red
-146	radar_objective_yellow
-147	radar_arms_dealing
-148	radar_mp_friend
-149	radar_celebrity_theft
-150	radar_weapon_assault_rifle
-151	radar_weapon_bat
-152	radar_weapon_grenade
-153	radar_weapon_health
-154	radar_weapon_knife
-155	radar_weapon_molotov
-156	radar_weapon_pistol
-157	radar_weapon_rocket
-158	radar_weapon_shotgun
-159	radar_weapon_smg
-160	radar_weapon_sniper
-161	radar_mp_noise
-162	radar_poi
-163	radar_passive
-164	radar_usingmenu
-165	radar_friend_franklin_p
-166	radar_friend_franklin_x
-167	radar_friend_michael_p
-168	radar_friend_michael_x
-169	radar_friend_trevor_p
-170	radar_friend_trevor_x
-171	radar_gang_cops_partner
-172	radar_friend_lamar
-173	radar_weapon_minigun
-174	radar_weapon_grenadeLauncher
-175	radar_weapon_armour
-176	radar_property_takeover
-177	radar_gang_mexicans_highlight
-178	radar_gang_bikers_highlight
-179	radar_triathlon_cycling
-180	radar_triathlon_swimming
-181	radar_property_takeover_bikers
-182	radar_property_takeover_cops
-183	radar_property_takeover_vagos
-184	radar_camera
-185	radar_centre_red
-186	radar_handcuff_keys_bikers
-187	radar_handcuff_keys_vagos
-188	radar_handcuffs_closed_bikers
-189	radar_handcuffs_closed_vagos
-190	radar_handcuffs_open_bikers
-191	radar_handcuffs_open_vagos
-192	radar_camera_badger
-193	radar_camera_facade
-194	radar_camera_ifruit
-195	radar_crim_arrest_bikers
-196	radar_crim_arrest_vagos
-197	radar_yoga
-198	radar_taxi
-199	radar_numbered_11
-200	radar_numbered_12
-201	radar_numbered_13
-202	radar_numbered_14
-203	radar_numbered_15
-204	radar_numbered_16
-205	radar_shrink
-206	radar_epsilon
-207	radar_financier_strand_grey
-208	radar_trevor_family_grey
-209	radar_trevor_family_red
-210	radar_franklin_family_grey
-211	radar_franklin_family_blue
-212	radar_franklin_a
-213	radar_franklin_b
-214	radar_franklin_c
-215	radar_numbered_red_1
-216	radar_numbered_red_2
-217	radar_numbered_red_3
-218	radar_numbered_red_4
-219	radar_numbered_red_5
-220	radar_numbered_red_6
-221	radar_numbered_red_7
-222	radar_numbered_red_8
-223	radar_numbered_red_9
-224	radar_numbered_red_10
-225	radar_gang_vehicle
-226	radar_gang_vehicle_bikers
-227	radar_gang_vehicle_cops
-228	radar_gang_vehicle_vagos
-229	radar_guncar
-230	radar_driving_bikers
-231	radar_driving_cops
-232	radar_driving_vagos
-233	radar_gang_cops_highlight
-234	radar_shield_bikers
-235	radar_shield_cops
-236	radar_shield_vagos
-237	radar_custody_bikers
-238	radar_custody_vagos
-239	radar_gang_wanted_bikers
-240	radar_gang_wanted_bikers_1
-241	radar_gang_wanted_bikers_2
-242	radar_gang_wanted_bikers_3
-243	radar_gang_wanted_bikers_4
-244	radar_gang_wanted_bikers_5
-245	radar_gang_wanted_vagos
-246	radar_gang_wanted_vagos_1
-247	radar_gang_wanted_vagos_2
-248	radar_gang_wanted_vagos_3
-249	radar_gang_wanted_vagos_4
-250	radar_gang_wanted_vagos_5
-251	radar_arms_dealing_air
-252	radar_playerstate_arrested
-253	radar_playerstate_custody
-254	radar_playerstate_driving
-255	radar_playerstate_keyholder
-256	radar_playerstate_partner
-257	radar_gang_wanted_1
-258	radar_gang_wanted_2
-259	radar_gang_wanted_3
-260	radar_gang_wanted_4
-261	radar_gang_wanted_5
-262	radar_ztype
-263	radar_stinger
-264	radar_packer
-265	radar_monroe
-266	radar_fairground
-267	radar_property
-268	radar_gang_highlight
-269	radar_altruist
-270	radar_ai
-271	radar_on_mission
-272	radar_cash_pickup
-273	radar_chop
-274	radar_dead
-275	radar_territory_locked
-276	radar_cash_lost
-277	radar_cash_vagos
-278	radar_cash_cops
-279	radar_hooker
-280	radar_friend
-281	radar_mission_2to4
-282	radar_mission_2to8
-283	radar_mission_2to12
-284	radar_mission_2to16
-285	radar_custody_dropoff
-286	radar_onmission_cops
-287	radar_onmission_lost
-288	radar_onmission_vagos
-289	radar_crim_carsteal_cops
-290	radar_crim_carsteal_bikers
-291	radar_crim_carsteal_vagos
-292	radar_band_strand
-293	radar_simeon_family
-294	radar_mission_1
-295	radar_mission_2
-296	radar_friend_darts
-297	radar_friend_comedyclub
-298	radar_friend_cinema
-299	radar_friend_tennis
-300	radar_friend_stripclub
-301	radar_friend_livemusic
-302	radar_friend_golf
-303	radar_bounty_hit
-304	radar_ugc_mission
-305	radar_horde
-306	radar_cratedrop
-307	radar_plane_drop
-308	radar_sub
-309	radar_race
-310	radar_deathmatch
-311	radar_arm_wrestling
-312	radar_mission_1to2
-313	radar_shootingrange_gunshop
-314	radar_race_air
-315	radar_race_land
-316	radar_race_sea
-317	radar_tow
-318	radar_garbage
-319	radar_drill
-320	radar_spikes
-321	radar_firetruck
-322	radar_minigun2
-323	radar_bugstar
-324	radar_submarine
-325	radar_chinook
-326	radar_getaway_car
-327	radar_mission_bikers_1
-328	radar_mission_bikers_1to2
-329	radar_mission_bikers_2
-330	radar_mission_bikers_2to4
-331	radar_mission_bikers_2to8
-332	radar_mission_bikers_2to12
-333	radar_mission_bikers_2to16
-334	radar_mission_cops_1
-335	radar_mission_cops_1to2
-336	radar_mission_cops_2
-337	radar_mission_cops_2to4
-338	radar_mission_cops_2to8
-339	radar_mission_cops_2to12
-340	radar_mission_cops_2to16
-341	radar_mission_vagos_1
-342	radar_mission_vagos_1to2
-343	radar_mission_vagos_2
-344	radar_mission_vagos_2to4
-345	radar_mission_vagos_2to8
-346	radar_mission_vagos_2to12
-347	radar_mission_vagos_2to16
-348	radar_gang_bike
-349	radar_gas_grenade
-350	radar_property_for_sale
-351	radar_gang_attack_package
-352	radar_martin_madrazzo
-353	radar_enemy_heli_spin
-354	radar_boost
-355	radar_devin
-356	radar_dock
-357	radar_garage
-358	radar_golf_flag
-359	radar_hangar
-360	radar_helipad
-361	radar_jerry_can
-362	radar_mask
-363	radar_heist_prep
-364	radar_incapacitated
-365	radar_spawn_point_pickup
-366	radar_boilersuit
-367	radar_completed
-368	radar_rockets
-369	radar_garage_for_sale
-370	radar_helipad_for_sale
-371	radar_dock_for_sale
-372	radar_hangar_for_sale
-373	radar_placeholder_6
-374	radar_business
-375	radar_business_for_sale
-376	radar_race_bike
-377	radar_parachute
-378	radar_team_deathmatch
-379	radar_race_foot
-380	radar_vehicle_deathmatch
-381	radar_barry
-382	radar_dom
-383	radar_maryann
-384	radar_cletus
-385	radar_josh
-386	radar_minute
-387	radar_omega
-388	radar_tonya
-389	radar_paparazzo
-390	radar_aim
-391	radar_cratedrop_background
-392	radar_green_and_net_player1
-393	radar_green_and_net_player2
-394	radar_green_and_net_player3
-395	radar_green_and_friendly
-396	radar_net_player1_and_net_player2
-397	radar_net_player1_and_net_player3
-398	radar_creator
-399	radar_creator_direction
-400	radar_abigail
-401	radar_blimp
-402	radar_repair
-403	radar_testosterone
-404	radar_dinghy
-405	radar_fanatic
-406	radar_invisible
-407	radar_info_icon
-408	radar_capture_the_flag
-409	radar_last_team_standing
-410	radar_boat
-411	radar_capture_the_flag_base
-412	radar_mp_crew
-413	radar_capture_the_flag_outline
-414	radar_capture_the_flag_base_nobag
-415	radar_weapon_jerrycan
-416	radar_rp
-417	radar_level_inside
-418	radar_bounty_hit_inside
-419	radar_capture_the_usaflag
-420	radar_capture_the_usaflag_outline
-421	radar_tank
-422	radar_player_heli
-423	radar_player_plane
-424	radar_player_jet
-425	radar_centre_stroke
-426	radar_player_guncar
-427	radar_player_boat
-428	radar_mp_heist
-429	radar_temp_1
-430	radar_temp_2
-431	radar_temp_3
-432	radar_temp_4
-433	radar_temp_5
-434	radar_temp_6
-435	radar_race_stunt
-436	radar_hot_property
-437	radar_urbanwarfare_versus
-438	radar_king_of_the_castle
-439	radar_player_king
-440	radar_dead_drop
-441	radar_penned_in
-442	radar_beast
-443	radar_edge_pointer
-444	radar_edge_crosstheline
-445	radar_mp_lamar
-446	radar_bennys
-447	radar_corner_number_1
-448	radar_corner_number_2
-449	radar_corner_number_3
-450	radar_corner_number_4
-451	radar_corner_number_5
-452	radar_corner_number_6
-453	radar_corner_number_7
-454	radar_corner_number_8
-455	radar_yacht
-456	radar_finders_keepers
-457	radar_assault_package
-458	radar_hunt_the_boss
-459	radar_sightseer
-460	radar_turreted_limo
-461	radar_belly_of_the_beast
-462	radar_yacht_location
-463	radar_pickup_beast
-464	radar_pickup_zoned
-465	radar_pickup_random
-466	radar_pickup_slow_time
-467	radar_pickup_swap
-468	radar_pickup_thermal
-469	radar_pickup_weed
-470	radar_weapon_railgun
-471	radar_seashark
-472	radar_pickup_hidden
-473	radar_warehouse
-474	radar_warehouse_for_sale
-475	radar_office
-476	radar_office_for_sale
-477	radar_truck
-478	radar_contraband
-479	radar_trailer
-480	radar_vip
-481	radar_cargobob
-482	radar_area_outline_blip
-483	radar_pickup_accelerator
-484	radar_pickup_ghost
-485	radar_pickup_detonator
-486	radar_pickup_bomb
-487	radar_pickup_armoured
-488	radar_stunt
-489	radar_weapon_lives
-490	radar_stunt_premium
-491	radar_adversary
-492	radar_biker_clubhouse
-493	radar_biker_caged_in
-494	radar_biker_turf_war
-495	radar_biker_joust
-496	radar_production_weed
-497	radar_production_crack
-498	radar_production_fake_id
-499	radar_production_meth
-500	radar_production_money
-501	radar_package
-502	radar_capture_1
-503	radar_capture_2
-504	radar_capture_3
-505	radar_capture_4
-506	radar_capture_5
-507	radar_capture_6
-508	radar_capture_7
-509	radar_capture_8
-510	radar_capture_9
-511	radar_capture_10
-512	radar_quad
-513	radar_bus
-514	radar_drugs_package
-515	radar_pickup_jump
-516	radar_adversary_4
-517	radar_adversary_8
-518	radar_adversary_10
-519	radar_adversary_12
-520	radar_adversary_16
-521	radar_laptop
-522	radar_pickup_deadline
-523	radar_sports_car
-524	radar_warehouse_vehicle
-525	radar_reg_papers
-526	radar_police_station_dropoff
-527	radar_junkyard
-528	radar_ex_vech_1
-529	radar_ex_vech_2
-530	radar_ex_vech_3
-531	radar_ex_vech_4
-532	radar_ex_vech_5
-533	radar_ex_vech_6
-534	radar_ex_vech_7
-535	radar_target_a
-536	radar_target_b
-537	radar_target_c
-538	radar_target_d
-539	radar_target_e
-540	radar_target_f
-541	radar_target_g
-542	radar_target_h
-543	radar_jugg
-544	radar_pickup_repair
-545	radar_steeringwheel
-546	radar_trophy
-547	radar_pickup_rocket_boost
-548	radar_pickup_homing_rocket
-549	radar_pickup_machinegun
-550	radar_pickup_parachute
-551	radar_pickup_time_5
-552	radar_pickup_time_10
-553	radar_pickup_time_15
-554	radar_pickup_time_20
-555	radar_pickup_time_30
-556	radar_supplies
-557	radar_property_bunker
-558	radar_gr_wvm_1
-559	radar_gr_wvm_2
-560	radar_gr_wvm_3
-561	radar_gr_wvm_4
-562	radar_gr_wvm_5
-563	radar_gr_wvm_6
-564	radar_gr_covert_ops
-565	radar_adversary_bunker
-566	radar_gr_moc_upgrade
-567	radar_gr_w_upgrade
-568	radar_sm_cargo
-569	radar_sm_hangar
-570	radar_tf_checkpoint
-571	radar_race_tf
-572	radar_sm_wp1
-573	radar_sm_wp2
-574	radar_sm_wp3
-575	radar_sm_wp4
-576	radar_sm_wp5
-577	radar_sm_wp6
-578	radar_sm_wp7
-579	radar_sm_wp8
-580	radar_sm_wp9
-581	radar_sm_wp10
-582	radar_sm_wp11
-583	radar_sm_wp12
-584	radar_sm_wp13
-585	radar_sm_wp14
-586	radar_nhp_bag
-587	radar_nhp_chest
-588	radar_nhp_orbit
-589	radar_nhp_veh1
-590	radar_nhp_base
-591	radar_nhp_overlay
-592	radar_nhp_turret
-593	radar_nhp_mg_firewall
-594	radar_nhp_mg_node
-595	radar_nhp_wp1
-596	radar_nhp_wp2
-597	radar_nhp_wp3
-598	radar_nhp_wp4
-599	radar_nhp_wp5
-600	radar_nhp_wp6
-601	radar_nhp_wp7
-602	radar_nhp_wp8
-603	radar_nhp_wp9
-604	radar_nhp_cctv
-605	radar_nhp_starterpack
-606	radar_nhp_turret_console
-607	radar_nhp_mg_mir_rotate
-608	radar_nhp_mg_mir_static
-609	radar_nhp_mg_proxy
-610	radar_acsr_race_target
-611	radar_acsr_race_hotring
-612	radar_acsr_wp1
-613	radar_acsr_wp2
-614	radar_bat_club_property
-615	radar_bat_cargo
-616	radar_bat_truck
-617	radar_bat_hack_jewel
-618	radar_bat_hack_gold
-619	radar_bat_keypad
-620	radar_bat_hack_target
-621	radar_pickup_dtb_health
-622	radar_pickup_dtb_blast_increase
-623	radar_pickup_dtb_blast_decrease
-624	radar_pickup_dtb_bomb_increase
-625	radar_pickup_dtb_bomb_decrease
-626	radar_bat_rival_club
-627	radar_bat_drone
-628	radar_bat_cash_reg
-629	radar_cctv
-630	radar_bat_assassinate
-631	radar_bat_pbus
-632	radar_bat_wp1
-633	radar_bat_wp2
-634	radar_bat_wp3
-635	radar_bat_wp4
-636	radar_bat_wp5
-637	radar_bat_wp6
-638	radar_blimp_2
-639	radar_oppressor_2
-640	radar_bat_wp7
-641	radar_arena_series
-642	radar_arena_premium
-643	radar_arena_workshop
-644	radar_race_wars
-645	radar_arena_turret
-646	radar_arena_rc_car
-647	radar_arena_rc_workshop
-648	radar_arena_trap_fire
-649	radar_arena_trap_flip
-650	radar_arena_trap_sea
-651	radar_arena_trap_turn
-652	radar_arena_trap_pit
-653	radar_arena_trap_mine
-654	radar_arena_trap_bomb
-655	radar_arena_trap_wall
-656	radar_arena_trap_brd
-657	radar_arena_trap_sbrd
-658	radar_arena_bruiser
-659	radar_arena_brutus
-660	radar_arena_cerberus
-661	radar_arena_deathbike
-662	radar_arena_dominator
-663	radar_arena_impaler
-664	radar_arena_imperator
-665	radar_arena_issi
-666	radar_arena_sasquatch
-667	radar_arena_scarab
-668	radar_arena_slamvan
-669	radar_arena_zr380
-670	radar_ap
-671	radar_comic_store
-672	radar_cop_car
-673	radar_rc_time_trials
-674	radar_king_of_the_hill
-675	radar_king_of_the_hill_teams
-676	radar_rucksack
-677	radar_shipping_container
-678	radar_agatha
-679	radar_casino
-680	radar_casino_table_games
-681	radar_casino_wheel
-682	radar_casino_concierge
-683	radar_casino_chips
-684	radar_casino_horse_racing
-685	radar_adversary_featured
-686	radar_roulette_1
-687	radar_roulette_2
-688	radar_roulette_3
-689	radar_roulette_4
-690	radar_roulette_5
-691	radar_roulette_6
-692	radar_roulette_7
-693	radar_roulette_8
-694	radar_roulette_9
-695	radar_roulette_10
-696	radar_roulette_11
-697	radar_roulette_12
-698	radar_roulette_13
-699	radar_roulette_14
-700	radar_roulette_15
-701	radar_roulette_16
-702	radar_roulette_17
-703	radar_roulette_18
-704	radar_roulette_19
-705	radar_roulette_20
-706	radar_roulette_21
-707	radar_roulette_22
-708	radar_roulette_23
-709	radar_roulette_24
-710	radar_roulette_25
-711	radar_roulette_26
-712	radar_roulette_27
-713	radar_roulette_28
-714	radar_roulette_29
-715	radar_roulette_30
-716	radar_roulette_31
-717	radar_roulette_32
-718	radar_roulette_33
-719	radar_roulette_34
-720	radar_roulette_35
-721	radar_roulette_36
-722	radar_roulette_0
-723	radar_roulette_00
-724	radar_limo
-725	radar_weapon_alien
-726	radar_race_open_wheel
-727	radar_rappel
-728	radar_swap_car
-729	radar_scuba_gear
-730	radar_cpanel_1
-731	radar_cpanel_2
-732	radar_cpanel_3
-733	radar_cpanel_4
-734	radar_snow_truck
-735	radar_buggy_1
-736	radar_buggy_2
-737	radar_zhaba
-738	radar_gerald
-739	radar_ron
-740	radar_arcade
-741	radar_drone_controls
-742	radar_rc_tank
-743	radar_stairs
-744	radar_camera_2
-745	radar_winky
-746	radar_mini_sub
-747	radar_kart_retro
-748	radar_kart_modern
-749	radar_military_quad
-750	radar_military_truck
-751	radar_ship_wheel
-752	radar_ufo
-753	radar_seasparrow2
-754	radar_dinghy2
-755	radar_patrol_boat
-756	radar_retro_sports_car
-757	radar_squadee
-758	radar_folding_wing_jet
-759	radar_valkyrie2
-760	radar_sub2
-761	radar_bolt_cutters
-762	radar_rappel_gear
-763	radar_keycard
-764	radar_password
-765	radar_island_heist_prep
-766	radar_island_party
-767	radar_control_tower
-768	radar_underwater_gate
-769	radar_power_switch
-770	radar_compound_gate
-771	radar_rappel_point
-772	radar_keypad
-773	radar_sub_controls
-774	radar_sub_periscope
-775	radar_sub_missile
-776	radar_painting
-777	radar_car_meet
-778	radar_car_test_area
-779	radar_auto_shop_property
-780	radar_docks_export
-781	radar_prize_car
-782	radar_test_car
-783	radar_car_robbery_board
-784	radar_car_robbery_prep
-785	radar_street_race_series
-786	radar_pursuit_series
-787	radar_car_meet_organiser
-788	radar_securoserv
-789	radar_bounty_collectibles
-790	radar_movie_collectibles
-791	radar_trailer_ramp
-792	radar_race_organiser
-793	radar_chalkboard_list
-794	radar_export_vehicle
-795	radar_train
-796	radar_heist_diamond
-797	radar_heist_doomsday
-798	radar_heist_island
-799	radar_slamvan2
-800	radar_crusader
-801	radar_construction_outfit
-802	radar_overlay_jammed
-803	radar_heist_island_unavailable
-804	radar_heist_diamond_unavailable
-805	radar_heist_doomsday_unavailable
-806	radar_placeholder_7
-807	radar_placeholder_8
-808	radar_placeholder_9
-809	radar_featured_series
-810	radar_vehicle_for_sale
-811	radar_van_keys
-812	radar_suv_service
-813	radar_security_contract
-814	radar_safe
-815	radar_ped_r
-816	radar_ped_e
-817	radar_payphone
-818	radar_patriot3
-819	radar_music_studio
-820	radar_jubilee
-821	radar_granger2
-822	radar_explosive_charge
-823	radar_deity
-824	radar_d_champion
-825	radar_buffalo4
-826	radar_agency
-827	radar_biker_bar
-828	radar_simeon_overlay
-829	radar_junk_skydive
-830	radar_luxury_car_showroom
-831	radar_car_showroom
-832	radar_car_showroom_simeon
-833	radar_flaming_skull
-834	radar_weapon_ammo
-835	radar_community_series
-836	radar_cayo_series
-837	radar_clubhouse_contract
-838	radar_agent_ulp
-839	radar_acid
-840	radar_acid_lab
-841	radar_dax_overlay
-842	radar_dead_drop_package
-843	radar_downtown_cab
-844	radar_gun_van
-845	radar_stash_house
-846	radar_tractor
-847	radar_warehouse_juggalo
-848	radar_warehouse_juggalo_dax
-849	radar_weapon_crowbar
-850	radar_duffel_bag
-851	radar_oil_tanker
-852	radar_acid_lab_tent
-853	radar_van_burrito
-854	radar_acid_boost
-855	radar_ped_gang_leader
-856	radar_multistorey_garage
-857	radar_seized_asset_sales
-858	radar_cayo_attrition
-859	radar_bicycle
-860	radar_bicycle_trial
-861	radar_raiju
-862	radar_conada2
-863	radar_overlay_ready_for_sell
-864	radar_overlay_missing_supplies
-865	radar_streamer216
-866	radar_signal_jammer
-867	radar_salvage_yard
-868	radar_robbery_prep_equipment
-869	radar_robbery_prep_overlay
-870	radar_yusuf
-871	radar_vincent
-872	radar_vinewood_garage
-873	radar_lstb
-874	radar_cctv_workstation
-875	radar_hacking_device
-876	radar_race_drag
-877	radar_race_drift
-878	radar_casino_prep
-879	radar_planning_wall
-880	radar_weapon_crate
-881	radar_weapon_snowball
-882	radar_train_signals_green
-883	radar_train_signals_red
-884	radar_office_transporter
-885	radar_yankton_survival
-886	radar_daily_bounty
-887	radar_bounty_target
-888	radar_filming_schedule
-889	radar_pizza_this
-890	radar_aircraft_carrier
-891	radar_weapon_emp
-892	radar_maude_eccles
-893	radar_bail_bonds_office
-894	radar_weapon_emp_mine
-895	radar_zombie_disease
-896	radar_zombie_proximity
-897	radar_zombie_fire
-898	radar_animal_possessed
-899	radar_mobile_phone
-900	radar_garment_factory
-901	radar_garment_factory_for_sale
-902	radar_garment_factory_equipment
-903	radar_field_hangar
-904	radar_field_hangar_for_sale
-905	radar_cargobob_ch53
-906	radar_chopper_lift_ammo
-907	radar_chopper_lift_armor
-908	radar_chopper_lift_explosives
-909	radar_chopper_lift_upgrade
-910	radar_chopper_lift_weapon
-911	radar_cargo_ship
-912	radar_submarine_missile
-913	radar_propeller_engine
-914	radar_shark
-915	radar_fast_travel
-916	radar_plane_duster2
-917	radar_plane_titan2
-918	radar_collectible
-919	radar_field_hangar_discount
-920	radar_garment_factory_discount
-921	radar_weapon_gusenberg_sweeper
-922	radar_weapon_tear_gas
-923	radar_dog
-924	radar_bobcat_security
-925	radar_smoke_shop
-926	radar_smoke_shop_for_sale
-927	radar_smoke_shop_attention
-928	radar_helitours
-929	radar_helitours_for_sale
-930	radar_helitours_attention
-931	radar_car_wash_business
-932	radar_car_wash_business_for_sale
-933	radar_car_wash_business_attention
-934	radar_attention
-935	radar_alarm
-936	radar_helitours_discount
-937	radar_smoke_shop_discount
-938	radar_car_wash_business_discount
-939	radar_real_estate
-940	radar_medical_courier
-941	radar_gruppe_sechs
-942	radar_fire_station
-943	radar_fire_truck
-944	radar_alpha_mail
-945	radar_ls_meteor
-946	radar_four20_survival
-947	radar_community_mission_series
-948	radar_property_mansion
-949	radar_ai_keypad
-950	radar_taxi_self_drive
-951	radar_train_subway
-952	radar_trashbag
-953	radar_mission_creator
-954	radar_cat
-955	radar_mansion_ai_m
-956	radar_mansion_ai_f
-957	radar_mansion_ai_gang
-958	radar_heist_art_unavailable
-959	radar_heist_art
-960	radar_property_mansion_art_heist
-961	radar_art_heist_prep
-962	radar_manhole_key
-963	radar_buyers_request
-964	radar_armored_caracara
-965	radar_witness
+0	radar_higher	https://docs-backend.fivem.net/blips/radar_higher.gif
+1	radar_level	https://docs-backend.fivem.net/blips/radar_level.png
+2	radar_lower	https://docs-backend.fivem.net/blips/radar_lower.gif
+3	radar_police_ped	https://docs-backend.fivem.net/blips/radar_police_ped.gif
+4	radar_wanted_radius	https://docs-backend.fivem.net/blips/radar_wanted_radius.png
+5	radar_area_blip	https://docs-backend.fivem.net/blips/radar_area_blip.png
+6	radar_centre	https://docs-backend.fivem.net/blips/radar_centre.png
+7	radar_north	https://docs-backend.fivem.net/blips/radar_north.png
+8	radar_waypoint	https://docs-backend.fivem.net/blips/radar_waypoint.png
+9	radar_radius_blip	https://docs-backend.fivem.net/blips/radar_radius_blip.png
+10	radar_radius_outline_blip	https://docs-backend.fivem.net/blips/radar_radius_outline_blip.png
+11	radar_weapon_higher	https://docs-backend.fivem.net/blips/radar_weapon_higher.gif
+12	radar_weapon_lower	https://docs-backend.fivem.net/blips/radar_weapon_lower.gif
+13	radar_higher_ai	https://docs-backend.fivem.net/blips/radar_higher_ai.gif
+14	radar_lower_ai	https://docs-backend.fivem.net/blips/radar_lower_ai.gif
+15	radar_police_heli_spin	https://docs-backend.fivem.net/blips/radar_police_heli_spin.gif
+16	radar_police_plane_move	https://docs-backend.fivem.net/blips/radar_police_plane_move.png
+17	radar_numbered_1	https://docs-backend.fivem.net/blips/radar_numbered_1.png
+18	radar_numbered_2	https://docs-backend.fivem.net/blips/radar_numbered_2.png
+19	radar_numbered_3	https://docs-backend.fivem.net/blips/radar_numbered_3.png
+20	radar_numbered_4	https://docs-backend.fivem.net/blips/radar_numbered_4.png
+21	radar_numbered_5	https://docs-backend.fivem.net/blips/radar_numbered_5.png
+22	radar_numbered_6	https://docs-backend.fivem.net/blips/radar_numbered_6.png
+23	radar_numbered_7	https://docs-backend.fivem.net/blips/radar_numbered_7.png
+24	radar_numbered_8	https://docs-backend.fivem.net/blips/radar_numbered_8.png
+25	radar_numbered_9	https://docs-backend.fivem.net/blips/radar_numbered_9.png
+26	radar_numbered_10	https://docs-backend.fivem.net/blips/radar_numbered_10.png
+27	radar_mp_crew	https://docs-backend.fivem.net/blips/radar_mp_crew.png
+28	radar_mp_friendlies	https://docs-backend.fivem.net/blips/radar_mp_friendlies.png
+29	radar_empty	https://docs-backend.fivem.net/blips/radar_empty.png
+30	radar_empty	https://docs-backend.fivem.net/blips/radar_empty.png
+31	radar_empty	https://docs-backend.fivem.net/blips/radar_empty.png
+32	radar_script_objective	https://docs-backend.fivem.net/blips/radar_script_objective.png
+33	radar_empty	https://docs-backend.fivem.net/blips/radar_empty.png
+34	radar_empty	https://docs-backend.fivem.net/blips/radar_empty.png
+35	radar_station	https://docs-backend.fivem.net/blips/radar_station.png
+36	radar_cable_car	https://docs-backend.fivem.net/blips/radar_cable_car.png
+37	radar_activities	https://docs-backend.fivem.net/blips/radar_activities.png
+38	radar_raceflag	https://docs-backend.fivem.net/blips/radar_raceflag.png
+39	radar_fire	https://docs-backend.fivem.net/blips/radar_fire.png
+40	radar_safehouse	https://docs-backend.fivem.net/blips/radar_safehouse.png
+41	radar_police	https://docs-backend.fivem.net/blips/radar_police.gif
+42	radar_police_chase	https://docs-backend.fivem.net/blips/radar_police_chase.gif
+43	radar_police_heli	https://docs-backend.fivem.net/blips/radar_police_heli.png
+44	radar_bomb_a	https://docs-backend.fivem.net/blips/radar_bomb_a.png
+45	radar_bomb_b	https://docs-backend.fivem.net/blips/radar_bomb_b.png
+46	radar_bomb_c	https://docs-backend.fivem.net/blips/radar_bomb_c.png
+47	radar_snitch	https://docs-backend.fivem.net/blips/radar_snitch.png
+48	radar_planning_locations	https://docs-backend.fivem.net/blips/radar_planning_locations.png
+49	radar_crim_arrest	https://docs-backend.fivem.net/blips/radar_crim_arrest.png
+50	radar_crim_carsteal	https://docs-backend.fivem.net/blips/radar_crim_carsteal.png
+51	radar_crim_drugs	https://docs-backend.fivem.net/blips/radar_crim_drugs.png
+52	radar_crim_holdups	https://docs-backend.fivem.net/blips/radar_crim_holdups.png
+53	radar_crim_pimping	https://docs-backend.fivem.net/blips/radar_crim_pimping.png
+54	radar_crim_player	https://docs-backend.fivem.net/blips/radar_crim_player.png
+55	radar_fence	https://docs-backend.fivem.net/blips/radar_fence.png
+56	radar_cop_patrol	https://docs-backend.fivem.net/blips/radar_cop_patrol.png
+57	radar_cop_player	https://docs-backend.fivem.net/blips/radar_cop_player.png
+58	radar_crim_wanted	https://docs-backend.fivem.net/blips/radar_crim_wanted.png
+59	radar_heist	https://docs-backend.fivem.net/blips/radar_heist.png
+60	radar_police_station	https://docs-backend.fivem.net/blips/radar_police_station.png
+61	radar_hospital	https://docs-backend.fivem.net/blips/radar_hospital.png
+62	radar_assassins_mark	https://docs-backend.fivem.net/blips/radar_assassins_mark.png
+63	radar_elevator	https://docs-backend.fivem.net/blips/radar_elevator.png
+64	radar_helicopter	https://docs-backend.fivem.net/blips/radar_helicopter.png
+65	radar_joyriders	https://docs-backend.fivem.net/blips/radar_joyriders.png
+66	radar_random_character	https://docs-backend.fivem.net/blips/radar_random_character.png
+67	radar_security_van	https://docs-backend.fivem.net/blips/radar_security_van.png
+68	radar_tow_truck	https://docs-backend.fivem.net/blips/radar_tow_truck.png
+69	radar_drive_thru	https://docs-backend.fivem.net/blips/radar_drive_thru.png
+70	radar_illegal_parking	https://docs-backend.fivem.net/blips/radar_illegal_parking.png
+71	radar_barber	https://docs-backend.fivem.net/blips/radar_barber.png
+72	radar_car_mod_shop	https://docs-backend.fivem.net/blips/radar_car_mod_shop.png
+73	radar_clothes_store	https://docs-backend.fivem.net/blips/radar_clothes_store.png
+74	radar_gym	https://docs-backend.fivem.net/blips/radar_gym.png
+75	radar_tattoo	https://docs-backend.fivem.net/blips/radar_tattoo.png
+76	radar_armenian_family	https://docs-backend.fivem.net/blips/radar_armenian_family.png
+77	radar_lester_family	https://docs-backend.fivem.net/blips/radar_lester_family.png
+78	radar_michael_family	https://docs-backend.fivem.net/blips/radar_michael_family.png
+79	radar_trevor_family	https://docs-backend.fivem.net/blips/radar_trevor_family.png
+80	radar_jewelry_heist	https://docs-backend.fivem.net/blips/radar_jewelry_heist.png
+81	radar_drag_race	https://docs-backend.fivem.net/blips/radar_drag_race.png
+82	radar_drag_race_finish	https://docs-backend.fivem.net/blips/radar_drag_race_finish.png
+83	radar_car_carrier	https://docs-backend.fivem.net/blips/radar_car_carrier.png
+84	radar_rampage	https://docs-backend.fivem.net/blips/radar_rampage.png
+85	radar_vinewood_tours	https://docs-backend.fivem.net/blips/radar_vinewood_tours.png
+86	radar_lamar_family	https://docs-backend.fivem.net/blips/radar_lamar_family.png
+87	radar_taco_van	https://docs-backend.fivem.net/blips/radar_taco_van.png
+88	radar_franklin_family	https://docs-backend.fivem.net/blips/radar_franklin_family.png
+89	radar_chinese_strand	https://docs-backend.fivem.net/blips/radar_chinese_strand.png
+90	radar_flight_school	https://docs-backend.fivem.net/blips/radar_flight_school.png
+91	radar_eye_sky	https://docs-backend.fivem.net/blips/radar_eye_sky.png
+92	radar_air_hockey	https://docs-backend.fivem.net/blips/radar_air_hockey.png
+93	radar_bar	https://docs-backend.fivem.net/blips/radar_bar.png
+94	radar_base_jump	https://docs-backend.fivem.net/blips/radar_base_jump.png
+95	radar_basketball	https://docs-backend.fivem.net/blips/radar_basketball.png
+96	radar_biolab_heist	https://docs-backend.fivem.net/blips/radar_biolab_heist.png
+97	radar_bowling	https://docs-backend.fivem.net/blips/radar_bowling.png
+98	radar_burger_shot	https://docs-backend.fivem.net/blips/radar_burger_shot.png
+99	radar_cabaret_club	https://docs-backend.fivem.net/blips/radar_cabaret_club.png
+100	radar_car_wash	https://docs-backend.fivem.net/blips/radar_car_wash.png
+101	radar_cluckin_bell	https://docs-backend.fivem.net/blips/radar_cluckin_bell.png
+102	radar_comedy_club	https://docs-backend.fivem.net/blips/radar_comedy_club.png
+103	radar_darts	https://docs-backend.fivem.net/blips/radar_darts.png
+104	radar_docks_heist	https://docs-backend.fivem.net/blips/radar_docks_heist.png
+105	radar_fbi_heist	https://docs-backend.fivem.net/blips/radar_fbi_heist.png
+106	radar_fbi_officers_strand	https://docs-backend.fivem.net/blips/radar_fbi_officers_strand.png
+107	radar_finale_bank_heist	https://docs-backend.fivem.net/blips/radar_finale_bank_heist.png
+108	radar_financier_strand	https://docs-backend.fivem.net/blips/radar_financier_strand.png
+109	radar_golf	https://docs-backend.fivem.net/blips/radar_golf.png
+110	radar_gun_shop	https://docs-backend.fivem.net/blips/radar_gun_shop.png
+111	radar_internet_cafe	https://docs-backend.fivem.net/blips/radar_internet_cafe.png
+112	radar_michael_family_exile	https://docs-backend.fivem.net/blips/radar_michael_family_exile.png
+113	radar_nice_house_heist	https://docs-backend.fivem.net/blips/radar_nice_house_heist.png
+114	radar_random_female	https://docs-backend.fivem.net/blips/radar_random_female.png
+115	radar_random_male	https://docs-backend.fivem.net/blips/radar_random_male.png
+116	radar_repo	https://docs-backend.fivem.net/blips/radar_repo.png
+117	radar_restaurant	https://docs-backend.fivem.net/blips/radar_restaurant.png
+118	radar_rural_bank_heist	https://docs-backend.fivem.net/blips/radar_rural_bank_heist.png
+119	radar_shooting_range	https://docs-backend.fivem.net/blips/radar_shooting_range.png
+120	radar_solomon_strand	https://docs-backend.fivem.net/blips/radar_solomon_strand.png
+121	radar_strip_club	https://docs-backend.fivem.net/blips/radar_strip_club.png
+122	radar_tennis	https://docs-backend.fivem.net/blips/radar_tennis.png
+123	radar_trevor_family_exile	https://docs-backend.fivem.net/blips/radar_trevor_family_exile.png
+124	radar_michael_trevor_family	https://docs-backend.fivem.net/blips/radar_michael_trevor_family.png
+125	radar_vehicle_spawn	https://docs-backend.fivem.net/blips/radar_vehicle_spawn.png
+126	radar_triathlon	https://docs-backend.fivem.net/blips/radar_triathlon.png
+127	radar_off_road_racing	https://docs-backend.fivem.net/blips/radar_off_road_racing.png
+128	radar_gang_cops	https://docs-backend.fivem.net/blips/radar_gang_cops.png
+129	radar_gang_mexicans	https://docs-backend.fivem.net/blips/radar_gang_mexicans.png
+130	radar_gang_bikers	https://docs-backend.fivem.net/blips/radar_gang_bikers.png
+131	radar_gang_families	https://docs-backend.fivem.net/blips/radar_gang_families.png
+132	radar_gang_professionals	https://docs-backend.fivem.net/blips/radar_gang_professionals.png
+133	radar_snitch_red	https://docs-backend.fivem.net/blips/radar_snitch_red.png
+134	radar_crim_cuff_keys	https://docs-backend.fivem.net/blips/radar_crim_cuff_keys.png
+135	radar_cinema	https://docs-backend.fivem.net/blips/radar_cinema.png
+136	radar_music_venue	https://docs-backend.fivem.net/blips/radar_music_venue.png
+137	radar_police_station_blue	https://docs-backend.fivem.net/blips/radar_police_station_blue.png
+138	radar_airport	https://docs-backend.fivem.net/blips/radar_airport.png
+139	radar_crim_saved_vehicle	https://docs-backend.fivem.net/blips/radar_crim_saved_vehicle.png
+140	radar_weed_stash	https://docs-backend.fivem.net/blips/radar_weed_stash.png
+141	radar_hunting	https://docs-backend.fivem.net/blips/radar_hunting.png
+142	radar_pool	https://docs-backend.fivem.net/blips/radar_pool.png
+143	radar_objective_blue	https://docs-backend.fivem.net/blips/radar_objective_blue.png
+144	radar_objective_green	https://docs-backend.fivem.net/blips/radar_objective_green.png
+145	radar_objective_red	https://docs-backend.fivem.net/blips/radar_objective_red.png
+146	radar_objective_yellow	https://docs-backend.fivem.net/blips/radar_objective_yellow.png
+147	radar_arms_dealing	https://docs-backend.fivem.net/blips/radar_arms_dealing.png
+148	radar_mp_friend	https://docs-backend.fivem.net/blips/radar_mp_friend.png
+149	radar_celebrity_theft	https://docs-backend.fivem.net/blips/radar_celebrity_theft.png
+150	radar_weapon_assault_rifle	https://docs-backend.fivem.net/blips/radar_weapon_assault_rifle.png
+151	radar_weapon_bat	https://docs-backend.fivem.net/blips/radar_weapon_bat.png
+152	radar_weapon_grenade	https://docs-backend.fivem.net/blips/radar_weapon_grenade.png
+153	radar_weapon_health	https://docs-backend.fivem.net/blips/radar_weapon_health.png
+154	radar_weapon_knife	https://docs-backend.fivem.net/blips/radar_weapon_knife.png
+155	radar_weapon_molotov	https://docs-backend.fivem.net/blips/radar_weapon_molotov.png
+156	radar_weapon_pistol	https://docs-backend.fivem.net/blips/radar_weapon_pistol.png
+157	radar_weapon_rocket	https://docs-backend.fivem.net/blips/radar_weapon_rocket.png
+158	radar_weapon_shotgun	https://docs-backend.fivem.net/blips/radar_weapon_shotgun.png
+159	radar_weapon_smg	https://docs-backend.fivem.net/blips/radar_weapon_smg.png
+160	radar_weapon_sniper	https://docs-backend.fivem.net/blips/radar_weapon_sniper.png
+161	radar_mp_noise	https://docs-backend.fivem.net/blips/radar_mp_noise.gif
+162	radar_poi	https://docs-backend.fivem.net/blips/radar_poi.png
+163	radar_passive	https://docs-backend.fivem.net/blips/radar_passive.png
+164	radar_usingmenu	https://docs-backend.fivem.net/blips/radar_usingmenu.png
+165	radar_friend_franklin_p	https://docs-backend.fivem.net/blips/radar_friend_franklin_p.png
+166	radar_friend_franklin_x	https://docs-backend.fivem.net/blips/radar_friend_franklin_x.png
+167	radar_friend_michael_p	https://docs-backend.fivem.net/blips/radar_friend_michael_p.png
+168	radar_friend_michael_x	https://docs-backend.fivem.net/blips/radar_friend_michael_x.png
+169	radar_friend_trevor_p	https://docs-backend.fivem.net/blips/radar_friend_trevor_p.png
+170	radar_friend_trevor_x	https://docs-backend.fivem.net/blips/radar_friend_trevor_x.png
+171	radar_gang_cops_partner	https://docs-backend.fivem.net/blips/radar_gang_cops_partner.png
+172	radar_friend_lamar	https://docs-backend.fivem.net/blips/radar_friend_lamar.png
+173	radar_weapon_minigun	https://docs-backend.fivem.net/blips/radar_weapon_minigun.png
+174	radar_weapon_grenadeLauncher	https://docs-backend.fivem.net/blips/radar_weapon_grenadeLauncher.png
+175	radar_weapon_armour	https://docs-backend.fivem.net/blips/radar_weapon_armour.png
+176	radar_property_takeover	https://docs-backend.fivem.net/blips/radar_property_takeover.png
+177	radar_gang_mexicans_highlight	https://docs-backend.fivem.net/blips/radar_gang_mexicans_highlight.png
+178	radar_gang_bikers_highlight	https://docs-backend.fivem.net/blips/radar_gang_bikers_highlight.png
+179	radar_triathlon_cycling	https://docs-backend.fivem.net/blips/radar_triathlon_cycling.png
+180	radar_triathlon_swimming	https://docs-backend.fivem.net/blips/radar_triathlon_swimming.png
+181	radar_property_takeover_bikers	https://docs-backend.fivem.net/blips/radar_property_takeover_bikers.png
+182	radar_property_takeover_cops	https://docs-backend.fivem.net/blips/radar_property_takeover_cops.png
+183	radar_property_takeover_vagos	https://docs-backend.fivem.net/blips/radar_property_takeover_vagos.png
+184	radar_camera	https://docs-backend.fivem.net/blips/radar_camera.png
+185	radar_centre_red	https://docs-backend.fivem.net/blips/radar_centre_red.png
+186	radar_handcuff_keys_bikers	https://docs-backend.fivem.net/blips/radar_handcuff_keys_bikers.png
+187	radar_handcuff_keys_vagos	https://docs-backend.fivem.net/blips/radar_handcuff_keys_vagos.png
+188	radar_handcuffs_closed_bikers	https://docs-backend.fivem.net/blips/radar_handcuffs_closed_bikers.png
+189	radar_handcuffs_closed_vagos	https://docs-backend.fivem.net/blips/radar_handcuffs_closed_vagos.png
+190	radar_handcuffs_open_bikers	https://docs-backend.fivem.net/blips/radar_handcuffs_open_bikers.png
+191	radar_handcuffs_open_vagos	https://docs-backend.fivem.net/blips/radar_handcuffs_open_vagos.png
+192	radar_camera_badger	https://docs-backend.fivem.net/blips/radar_camera_badger.png
+193	radar_camera_facade	https://docs-backend.fivem.net/blips/radar_camera_facade.png
+194	radar_camera_ifruit	https://docs-backend.fivem.net/blips/radar_camera_ifruit.png
+195	radar_crim_arrest_bikers	https://docs-backend.fivem.net/blips/radar_crim_arrest_bikers.png
+196	radar_crim_arrest_vagos	https://docs-backend.fivem.net/blips/radar_crim_arrest_vagos.png
+197	radar_yoga	https://docs-backend.fivem.net/blips/radar_yoga.png
+198	radar_taxi	https://docs-backend.fivem.net/blips/radar_taxi.png
+199	radar_numbered_11	https://docs-backend.fivem.net/blips/radar_numbered_11.png
+200	radar_numbered_12	https://docs-backend.fivem.net/blips/radar_numbered_12.png
+201	radar_numbered_13	https://docs-backend.fivem.net/blips/radar_numbered_13.png
+202	radar_numbered_14	https://docs-backend.fivem.net/blips/radar_numbered_14.png
+203	radar_numbered_15	https://docs-backend.fivem.net/blips/radar_numbered_15.png
+204	radar_numbered_16	https://docs-backend.fivem.net/blips/radar_numbered_16.png
+205	radar_shrink	https://docs-backend.fivem.net/blips/radar_shrink.png
+206	radar_epsilon	https://docs-backend.fivem.net/blips/radar_epsilon.png
+207	radar_financier_strand_grey	https://docs-backend.fivem.net/blips/radar_financier_strand_grey.png
+208	radar_trevor_family_grey	https://docs-backend.fivem.net/blips/radar_trevor_family_grey.png
+209	radar_trevor_family_red	https://docs-backend.fivem.net/blips/radar_trevor_family_red.png
+210	radar_franklin_family_grey	https://docs-backend.fivem.net/blips/radar_franklin_family_grey.png
+211	radar_franklin_family_blue	https://docs-backend.fivem.net/blips/radar_franklin_family_blue.png
+212	radar_franklin_a	https://docs-backend.fivem.net/blips/radar_franklin_a.png
+213	radar_franklin_b	https://docs-backend.fivem.net/blips/radar_franklin_b.png
+214	radar_franklin_c	https://docs-backend.fivem.net/blips/radar_franklin_c.png
+215	radar_numbered_red_1	https://docs-backend.fivem.net/blips/radar_numbered_red_1.png
+216	radar_numbered_red_2	https://docs-backend.fivem.net/blips/radar_numbered_red_2.png
+217	radar_numbered_red_3	https://docs-backend.fivem.net/blips/radar_numbered_red_3.png
+218	radar_numbered_red_4	https://docs-backend.fivem.net/blips/radar_numbered_red_4.png
+219	radar_numbered_red_5	https://docs-backend.fivem.net/blips/radar_numbered_red_5.png
+220	radar_numbered_red_6	https://docs-backend.fivem.net/blips/radar_numbered_red_6.png
+221	radar_numbered_red_7	https://docs-backend.fivem.net/blips/radar_numbered_red_7.png
+222	radar_numbered_red_8	https://docs-backend.fivem.net/blips/radar_numbered_red_8.png
+223	radar_numbered_red_9	https://docs-backend.fivem.net/blips/radar_numbered_red_9.png
+224	radar_numbered_red_10	https://docs-backend.fivem.net/blips/radar_numbered_red_10.png
+225	radar_gang_vehicle	https://docs-backend.fivem.net/blips/radar_gang_vehicle.png
+226	radar_gang_vehicle_bikers	https://docs-backend.fivem.net/blips/radar_gang_vehicle_bikers.png
+227	radar_gang_vehicle_cops	https://docs-backend.fivem.net/blips/radar_gang_vehicle_cops.png
+228	radar_gang_vehicle_vagos	https://docs-backend.fivem.net/blips/radar_gang_vehicle_vagos.png
+229	radar_guncar	https://docs-backend.fivem.net/blips/radar_guncar.png
+230	radar_driving_bikers	https://docs-backend.fivem.net/blips/radar_driving_bikers.png
+231	radar_driving_cops	https://docs-backend.fivem.net/blips/radar_driving_cops.png
+232	radar_driving_vagos	https://docs-backend.fivem.net/blips/radar_driving_vagos.png
+233	radar_gang_cops_highlight	https://docs-backend.fivem.net/blips/radar_gang_cops_highlight.png
+234	radar_shield_bikers	https://docs-backend.fivem.net/blips/radar_shield_bikers.png
+235	radar_shield_cops	https://docs-backend.fivem.net/blips/radar_shield_cops.png
+236	radar_shield_vagos	https://docs-backend.fivem.net/blips/radar_shield_vagos.png
+237	radar_custody_bikers	https://docs-backend.fivem.net/blips/radar_custody_bikers.png
+238	radar_custody_vagos	https://docs-backend.fivem.net/blips/radar_custody_vagos.png
+239	radar_gang_wanted_bikers	https://docs-backend.fivem.net/blips/radar_gang_wanted_bikers.png
+240	radar_gang_wanted_bikers_1	https://docs-backend.fivem.net/blips/radar_gang_wanted_bikers_1.png
+241	radar_gang_wanted_bikers_2	https://docs-backend.fivem.net/blips/radar_gang_wanted_bikers_2.png
+242	radar_gang_wanted_bikers_3	https://docs-backend.fivem.net/blips/radar_gang_wanted_bikers_3.png
+243	radar_gang_wanted_bikers_4	https://docs-backend.fivem.net/blips/radar_gang_wanted_bikers_4.png
+244	radar_gang_wanted_bikers_5	https://docs-backend.fivem.net/blips/radar_gang_wanted_bikers_5.png
+245	radar_gang_wanted_vagos	https://docs-backend.fivem.net/blips/radar_gang_wanted_vagos.png
+246	radar_gang_wanted_vagos_1	https://docs-backend.fivem.net/blips/radar_gang_wanted_vagos_1.png
+247	radar_gang_wanted_vagos_2	https://docs-backend.fivem.net/blips/radar_gang_wanted_vagos_2.png
+248	radar_gang_wanted_vagos_3	https://docs-backend.fivem.net/blips/radar_gang_wanted_vagos_3.png
+249	radar_gang_wanted_vagos_4	https://docs-backend.fivem.net/blips/radar_gang_wanted_vagos_4.png
+250	radar_gang_wanted_vagos_5	https://docs-backend.fivem.net/blips/radar_gang_wanted_vagos_5.png
+251	radar_arms_dealing_air	https://docs-backend.fivem.net/blips/radar_arms_dealing_air.png
+252	radar_playerstate_arrested	https://docs-backend.fivem.net/blips/radar_playerstate_arrested.png
+253	radar_playerstate_custody	https://docs-backend.fivem.net/blips/radar_playerstate_custody.png
+254	radar_playerstate_driving	https://docs-backend.fivem.net/blips/radar_playerstate_driving.png
+255	radar_playerstate_keyholder	https://docs-backend.fivem.net/blips/radar_playerstate_keyholder.png
+256	radar_playerstate_partner	https://docs-backend.fivem.net/blips/radar_playerstate_partner.png
+257	radar_gang_wanted_1	https://docs-backend.fivem.net/blips/radar_gang_wanted_1.png
+258	radar_gang_wanted_2	https://docs-backend.fivem.net/blips/radar_gang_wanted_2.png
+259	radar_gang_wanted_3	https://docs-backend.fivem.net/blips/radar_gang_wanted_3.png
+260	radar_gang_wanted_4	https://docs-backend.fivem.net/blips/radar_gang_wanted_4.png
+261	radar_gang_wanted_5	https://docs-backend.fivem.net/blips/radar_gang_wanted_5.png
+262	radar_ztype	https://docs-backend.fivem.net/blips/radar_ztype.png
+263	radar_stinger	https://docs-backend.fivem.net/blips/radar_stinger.png
+264	radar_packer	https://docs-backend.fivem.net/blips/radar_packer.png
+265	radar_monroe	https://docs-backend.fivem.net/blips/radar_monroe.png
+266	radar_fairground	https://docs-backend.fivem.net/blips/radar_fairground.png
+267	radar_property	https://docs-backend.fivem.net/blips/radar_property.png
+268	radar_gang_highlight	https://docs-backend.fivem.net/blips/radar_gang_highlight.png
+269	radar_altruist	https://docs-backend.fivem.net/blips/radar_altruist.png
+270	radar_ai	https://docs-backend.fivem.net/blips/radar_ai.png
+271	radar_on_mission	https://docs-backend.fivem.net/blips/radar_on_mission.png
+272	radar_cash_pickup	https://docs-backend.fivem.net/blips/radar_cash_pickup.png
+273	radar_chop	https://docs-backend.fivem.net/blips/radar_chop.png
+274	radar_dead	https://docs-backend.fivem.net/blips/radar_dead.png
+275	radar_territory_locked	https://docs-backend.fivem.net/blips/radar_territory_locked.png
+276	radar_cash_lost	https://docs-backend.fivem.net/blips/radar_cash_lost.png
+277	radar_cash_vagos	https://docs-backend.fivem.net/blips/radar_cash_vagos.png
+278	radar_cash_cops	https://docs-backend.fivem.net/blips/radar_cash_cops.png
+279	radar_hooker	https://docs-backend.fivem.net/blips/radar_hooker.png
+280	radar_friend	https://docs-backend.fivem.net/blips/radar_friend.png
+281	radar_mission_2to4	https://docs-backend.fivem.net/blips/radar_mission_2to4.png
+282	radar_mission_2to8	https://docs-backend.fivem.net/blips/radar_mission_2to8.png
+283	radar_mission_2to12	https://docs-backend.fivem.net/blips/radar_mission_2to12.png
+284	radar_mission_2to16	https://docs-backend.fivem.net/blips/radar_mission_2to16.png
+285	radar_custody_dropoff	https://docs-backend.fivem.net/blips/radar_custody_dropoff.png
+286	radar_onmission_cops	https://docs-backend.fivem.net/blips/radar_onmission_cops.png
+287	radar_onmission_lost	https://docs-backend.fivem.net/blips/radar_onmission_lost.png
+288	radar_onmission_vagos	https://docs-backend.fivem.net/blips/radar_onmission_vagos.png
+289	radar_crim_carsteal_cops	https://docs-backend.fivem.net/blips/radar_crim_carsteal_cops.png
+290	radar_crim_carsteal_bikers	https://docs-backend.fivem.net/blips/radar_crim_carsteal_bikers.png
+291	radar_crim_carsteal_vagos	https://docs-backend.fivem.net/blips/radar_crim_carsteal_vagos.png
+292	radar_band_strand	https://docs-backend.fivem.net/blips/radar_band_strand.png
+293	radar_simeon_family	https://docs-backend.fivem.net/blips/radar_simeon_family.png
+294	radar_mission_1	https://docs-backend.fivem.net/blips/radar_mission_1.png
+295	radar_mission_2	https://docs-backend.fivem.net/blips/radar_mission_2.png
+296	radar_friend_darts	https://docs-backend.fivem.net/blips/radar_friend_darts.png
+297	radar_friend_comedyclub	https://docs-backend.fivem.net/blips/radar_friend_comedyclub.png
+298	radar_friend_cinema	https://docs-backend.fivem.net/blips/radar_friend_cinema.png
+299	radar_friend_tennis	https://docs-backend.fivem.net/blips/radar_friend_tennis.png
+300	radar_friend_stripclub	https://docs-backend.fivem.net/blips/radar_friend_stripclub.png
+301	radar_friend_livemusic	https://docs-backend.fivem.net/blips/radar_friend_livemusic.png
+302	radar_friend_golf	https://docs-backend.fivem.net/blips/radar_friend_golf.png
+303	radar_bounty_hit	https://docs-backend.fivem.net/blips/radar_bounty_hit.png
+304	radar_ugc_mission	https://docs-backend.fivem.net/blips/radar_ugc_mission.png
+305	radar_horde	https://docs-backend.fivem.net/blips/radar_horde.png
+306	radar_cratedrop	https://docs-backend.fivem.net/blips/radar_cratedrop.png
+307	radar_plane_drop	https://docs-backend.fivem.net/blips/radar_plane_drop.png
+308	radar_sub	https://docs-backend.fivem.net/blips/radar_sub.png
+309	radar_race	https://docs-backend.fivem.net/blips/radar_race.png
+310	radar_deathmatch	https://docs-backend.fivem.net/blips/radar_deathmatch.png
+311	radar_arm_wrestling	https://docs-backend.fivem.net/blips/radar_arm_wrestling.png
+312	radar_mission_1to2	https://docs-backend.fivem.net/blips/radar_mission_1to2.png
+313	radar_shootingrange_gunshop	https://docs-backend.fivem.net/blips/radar_shootingrange_gunshop.png
+314	radar_race_air	https://docs-backend.fivem.net/blips/radar_race_air.png
+315	radar_race_land	https://docs-backend.fivem.net/blips/radar_race_land.png
+316	radar_race_sea	https://docs-backend.fivem.net/blips/radar_race_sea.png
+317	radar_tow	https://docs-backend.fivem.net/blips/radar_tow.png
+318	radar_garbage	https://docs-backend.fivem.net/blips/radar_garbage.png
+319	radar_drill	https://docs-backend.fivem.net/blips/radar_drill.png
+320	radar_spikes	https://docs-backend.fivem.net/blips/radar_spikes.png
+321	radar_firetruck	https://docs-backend.fivem.net/blips/radar_firetruck.png
+322	radar_minigun2	https://docs-backend.fivem.net/blips/radar_minigun2.png
+323	radar_bugstar	https://docs-backend.fivem.net/blips/radar_bugstar.png
+324	radar_submarine	https://docs-backend.fivem.net/blips/radar_submarine.png
+325	radar_chinook	https://docs-backend.fivem.net/blips/radar_chinook.png
+326	radar_getaway_car	https://docs-backend.fivem.net/blips/radar_getaway_car.png
+327	radar_mission_bikers_1	https://docs-backend.fivem.net/blips/radar_mission_bikers_1.png
+328	radar_mission_bikers_1to2	https://docs-backend.fivem.net/blips/radar_mission_bikers_1to2.png
+329	radar_mission_bikers_2	https://docs-backend.fivem.net/blips/radar_mission_bikers_2.png
+330	radar_mission_bikers_2to4	https://docs-backend.fivem.net/blips/radar_mission_bikers_2to4.png
+331	radar_mission_bikers_2to8	https://docs-backend.fivem.net/blips/radar_mission_bikers_2to8.png
+332	radar_mission_bikers_2to12	https://docs-backend.fivem.net/blips/radar_mission_bikers_2to12.png
+333	radar_mission_bikers_2to16	https://docs-backend.fivem.net/blips/radar_mission_bikers_2to16.png
+334	radar_mission_cops_1	https://docs-backend.fivem.net/blips/radar_mission_cops_1.png
+335	radar_mission_cops_1to2	https://docs-backend.fivem.net/blips/radar_mission_cops_1to2.png
+336	radar_mission_cops_2	https://docs-backend.fivem.net/blips/radar_mission_cops_2.png
+337	radar_mission_cops_2to4	https://docs-backend.fivem.net/blips/radar_mission_cops_2to4.png
+338	radar_mission_cops_2to8	https://docs-backend.fivem.net/blips/radar_mission_cops_2to8.png
+339	radar_mission_cops_2to12	https://docs-backend.fivem.net/blips/radar_mission_cops_2to12.png
+340	radar_mission_cops_2to16	https://docs-backend.fivem.net/blips/radar_mission_cops_2to16.png
+341	radar_mission_vagos_1	https://docs-backend.fivem.net/blips/radar_mission_vagos_1.png
+342	radar_mission_vagos_1to2	https://docs-backend.fivem.net/blips/radar_mission_vagos_1to2.png
+343	radar_mission_vagos_2	https://docs-backend.fivem.net/blips/radar_mission_vagos_2.png
+344	radar_mission_vagos_2to4	https://docs-backend.fivem.net/blips/radar_mission_vagos_2to4.png
+345	radar_mission_vagos_2to8	https://docs-backend.fivem.net/blips/radar_mission_vagos_2to8.png
+346	radar_mission_vagos_2to12	https://docs-backend.fivem.net/blips/radar_mission_vagos_2to12.png
+347	radar_mission_vagos_2to16	https://docs-backend.fivem.net/blips/radar_mission_vagos_2to16.png
+348	radar_gang_bike	https://docs-backend.fivem.net/blips/radar_gang_bike.png
+349	radar_gas_grenade	https://docs-backend.fivem.net/blips/radar_gas_grenade.png
+350	radar_property_for_sale	https://docs-backend.fivem.net/blips/radar_property_for_sale.png
+351	radar_gang_attack_package	https://docs-backend.fivem.net/blips/radar_gang_attack_package.png
+352	radar_martin_madrazzo	https://docs-backend.fivem.net/blips/radar_martin_madrazzo.png
+353	radar_enemy_heli_spin	https://docs-backend.fivem.net/blips/radar_enemy_heli_spin.gif
+354	radar_boost	https://docs-backend.fivem.net/blips/radar_boost.png
+355	radar_devin	https://docs-backend.fivem.net/blips/radar_devin.png
+356	radar_dock	https://docs-backend.fivem.net/blips/radar_dock.png
+357	radar_garage	https://docs-backend.fivem.net/blips/radar_garage.png
+358	radar_golf_flag	https://docs-backend.fivem.net/blips/radar_golf_flag.png
+359	radar_hangar	https://docs-backend.fivem.net/blips/radar_hangar.png
+360	radar_helipad	https://docs-backend.fivem.net/blips/radar_helipad.png
+361	radar_jerry_can	https://docs-backend.fivem.net/blips/radar_jerry_can.png
+362	radar_mask	https://docs-backend.fivem.net/blips/radar_mask.png
+363	radar_heist_prep	https://docs-backend.fivem.net/blips/radar_heist_prep.png
+364	radar_incapacitated	https://docs-backend.fivem.net/blips/radar_incapacitated.png
+365	radar_spawn_point_pickup	https://docs-backend.fivem.net/blips/radar_spawn_point_pickup.png
+366	radar_boilersuit	https://docs-backend.fivem.net/blips/radar_boilersuit.png
+367	radar_completed	https://docs-backend.fivem.net/blips/radar_completed.png
+368	radar_rockets	https://docs-backend.fivem.net/blips/radar_rockets.png
+369	radar_garage_for_sale	https://docs-backend.fivem.net/blips/radar_garage_for_sale.png
+370	radar_helipad_for_sale	https://docs-backend.fivem.net/blips/radar_helipad_for_sale.png
+371	radar_dock_for_sale	https://docs-backend.fivem.net/blips/radar_dock_for_sale.png
+372	radar_hangar_for_sale	https://docs-backend.fivem.net/blips/radar_hangar_for_sale.png
+373	radar_placeholder_6	https://docs-backend.fivem.net/blips/radar_placeholder_6.png
+374	radar_business	https://docs-backend.fivem.net/blips/radar_business.png
+375	radar_business_for_sale	https://docs-backend.fivem.net/blips/radar_business_for_sale.png
+376	radar_race_bike	https://docs-backend.fivem.net/blips/radar_race_bike.png
+377	radar_parachute	https://docs-backend.fivem.net/blips/radar_parachute.png
+378	radar_team_deathmatch	https://docs-backend.fivem.net/blips/radar_team_deathmatch.png
+379	radar_race_foot	https://docs-backend.fivem.net/blips/radar_race_foot.png
+380	radar_vehicle_deathmatch	https://docs-backend.fivem.net/blips/radar_vehicle_deathmatch.png
+381	radar_barry	https://docs-backend.fivem.net/blips/radar_barry.png
+382	radar_dom	https://docs-backend.fivem.net/blips/radar_dom.png
+383	radar_maryann	https://docs-backend.fivem.net/blips/radar_maryann.png
+384	radar_cletus	https://docs-backend.fivem.net/blips/radar_cletus.png
+385	radar_josh	https://docs-backend.fivem.net/blips/radar_josh.png
+386	radar_minute	https://docs-backend.fivem.net/blips/radar_minute.png
+387	radar_omega	https://docs-backend.fivem.net/blips/radar_omega.png
+388	radar_tonya	https://docs-backend.fivem.net/blips/radar_tonya.png
+389	radar_paparazzo	https://docs-backend.fivem.net/blips/radar_paparazzo.png
+390	radar_aim	https://docs-backend.fivem.net/blips/radar_aim.png
+391	radar_cratedrop_background	https://docs-backend.fivem.net/blips/radar_cratedrop_background.png
+392	radar_green_and_net_player1	https://docs-backend.fivem.net/blips/radar_green_and_net_player1.png
+393	radar_green_and_net_player2	https://docs-backend.fivem.net/blips/radar_green_and_net_player2.png
+394	radar_green_and_net_player3	https://docs-backend.fivem.net/blips/radar_green_and_net_player3.png
+395	radar_green_and_friendly	https://docs-backend.fivem.net/blips/radar_green_and_friendly.png
+396	radar_net_player1_and_net_player2	https://docs-backend.fivem.net/blips/radar_net_player1_and_net_player2.png
+397	radar_net_player1_and_net_player3	https://docs-backend.fivem.net/blips/radar_net_player1_and_net_player3.png
+398	radar_creator	https://docs-backend.fivem.net/blips/radar_creator.png
+399	radar_creator_direction	https://docs-backend.fivem.net/blips/radar_creator_direction.png
+400	radar_abigail	https://docs-backend.fivem.net/blips/radar_abigail.png
+401	radar_blimp	https://docs-backend.fivem.net/blips/radar_blimp.png
+402	radar_repair	https://docs-backend.fivem.net/blips/radar_repair.png
+403	radar_testosterone	https://docs-backend.fivem.net/blips/radar_testosterone.png
+404	radar_dinghy	https://docs-backend.fivem.net/blips/radar_dinghy.png
+405	radar_fanatic	https://docs-backend.fivem.net/blips/radar_fanatic.png
+406	radar_invisible	https://docs-backend.fivem.net/blips/radar_invisible.png
+407	radar_info_icon	https://docs-backend.fivem.net/blips/radar_info_icon.png
+408	radar_capture_the_flag	https://docs-backend.fivem.net/blips/radar_capture_the_flag.png
+409	radar_last_team_standing	https://docs-backend.fivem.net/blips/radar_last_team_standing.png
+410	radar_boat	https://docs-backend.fivem.net/blips/radar_boat.png
+411	radar_capture_the_flag_base	https://docs-backend.fivem.net/blips/radar_capture_the_flag_base.png
+412	radar_mp_crew	https://docs-backend.fivem.net/blips/radar_mp_crew.png
+413	radar_capture_the_flag_outline	https://docs-backend.fivem.net/blips/radar_capture_the_flag_outline.png
+414	radar_capture_the_flag_base_nobag	https://docs-backend.fivem.net/blips/radar_capture_the_flag_base_nobag.png
+415	radar_weapon_jerrycan	https://docs-backend.fivem.net/blips/radar_weapon_jerrycan.png
+416	radar_rp	https://docs-backend.fivem.net/blips/radar_rp.png
+417	radar_level_inside	https://docs-backend.fivem.net/blips/radar_level_inside.png
+418	radar_bounty_hit_inside	https://docs-backend.fivem.net/blips/radar_bounty_hit_inside.png
+419	radar_capture_the_usaflag	https://docs-backend.fivem.net/blips/radar_capture_the_usaflag.png
+420	radar_capture_the_usaflag_outline	https://docs-backend.fivem.net/blips/radar_capture_the_usaflag_outline.png
+421	radar_tank	https://docs-backend.fivem.net/blips/radar_tank.png
+422	radar_player_heli	https://docs-backend.fivem.net/blips/radar_player_heli.gif
+423	radar_player_plane	https://docs-backend.fivem.net/blips/radar_player_plane.png
+424	radar_player_jet	https://docs-backend.fivem.net/blips/radar_player_jet.png
+425	radar_centre_stroke	https://docs-backend.fivem.net/blips/radar_centre_stroke.png
+426	radar_player_guncar	https://docs-backend.fivem.net/blips/radar_player_guncar.png
+427	radar_player_boat	https://docs-backend.fivem.net/blips/radar_player_boat.png
+428	radar_mp_heist	https://docs-backend.fivem.net/blips/radar_mp_heist.png
+429	radar_temp_1	https://docs-backend.fivem.net/blips/radar_temp_1.png
+430	radar_temp_2	https://docs-backend.fivem.net/blips/radar_temp_2.png
+431	radar_temp_3	https://docs-backend.fivem.net/blips/radar_temp_3.png
+432	radar_temp_4	https://docs-backend.fivem.net/blips/radar_temp_4.png
+433	radar_temp_5	https://docs-backend.fivem.net/blips/radar_temp_5.png
+434	radar_temp_6	https://docs-backend.fivem.net/blips/radar_temp_6.png
+435	radar_race_stunt	https://docs-backend.fivem.net/blips/radar_race_stunt.png
+436	radar_hot_property	https://docs-backend.fivem.net/blips/radar_hot_property.png
+437	radar_urbanwarfare_versus	https://docs-backend.fivem.net/blips/radar_urbanwarfare_versus.png
+438	radar_king_of_the_castle	https://docs-backend.fivem.net/blips/radar_king_of_the_castle.png
+439	radar_player_king	https://docs-backend.fivem.net/blips/radar_player_king.png
+440	radar_dead_drop	https://docs-backend.fivem.net/blips/radar_dead_drop.png
+441	radar_penned_in	https://docs-backend.fivem.net/blips/radar_penned_in.png
+442	radar_beast	https://docs-backend.fivem.net/blips/radar_beast.png
+443	radar_edge_pointer	https://docs-backend.fivem.net/blips/radar_edge_pointer.png
+444	radar_edge_crosstheline	https://docs-backend.fivem.net/blips/radar_edge_crosstheline.png
+445	radar_mp_lamar	https://docs-backend.fivem.net/blips/radar_mp_lamar.png
+446	radar_bennys	https://docs-backend.fivem.net/blips/radar_bennys.png
+447	radar_corner_number_1	https://docs-backend.fivem.net/blips/radar_corner_number_1.png
+448	radar_corner_number_2	https://docs-backend.fivem.net/blips/radar_corner_number_2.png
+449	radar_corner_number_3	https://docs-backend.fivem.net/blips/radar_corner_number_3.png
+450	radar_corner_number_4	https://docs-backend.fivem.net/blips/radar_corner_number_4.png
+451	radar_corner_number_5	https://docs-backend.fivem.net/blips/radar_corner_number_5.png
+452	radar_corner_number_6	https://docs-backend.fivem.net/blips/radar_corner_number_6.png
+453	radar_corner_number_7	https://docs-backend.fivem.net/blips/radar_corner_number_7.png
+454	radar_corner_number_8	https://docs-backend.fivem.net/blips/radar_corner_number_8.png
+455	radar_yacht	https://docs-backend.fivem.net/blips/radar_yacht.png
+456	radar_finders_keepers	https://docs-backend.fivem.net/blips/radar_finders_keepers.png
+457	radar_assault_package	https://docs-backend.fivem.net/blips/radar_assault_package.png
+458	radar_hunt_the_boss	https://docs-backend.fivem.net/blips/radar_hunt_the_boss.png
+459	radar_sightseer	https://docs-backend.fivem.net/blips/radar_sightseer.png
+460	radar_turreted_limo	https://docs-backend.fivem.net/blips/radar_turreted_limo.png
+461	radar_belly_of_the_beast	https://docs-backend.fivem.net/blips/radar_belly_of_the_beast.png
+462	radar_yacht_location	https://docs-backend.fivem.net/blips/radar_yacht_location.png
+463	radar_pickup_beast	https://docs-backend.fivem.net/blips/radar_pickup_beast.png
+464	radar_pickup_zoned	https://docs-backend.fivem.net/blips/radar_pickup_zoned.png
+465	radar_pickup_random	https://docs-backend.fivem.net/blips/radar_pickup_random.png
+466	radar_pickup_slow_time	https://docs-backend.fivem.net/blips/radar_pickup_slow_time.png
+467	radar_pickup_swap	https://docs-backend.fivem.net/blips/radar_pickup_swap.png
+468	radar_pickup_thermal	https://docs-backend.fivem.net/blips/radar_pickup_thermal.png
+469	radar_pickup_weed	https://docs-backend.fivem.net/blips/radar_pickup_weed.png
+470	radar_weapon_railgun	https://docs-backend.fivem.net/blips/radar_weapon_railgun.png
+471	radar_seashark	https://docs-backend.fivem.net/blips/radar_seashark.png
+472	radar_pickup_hidden	https://docs-backend.fivem.net/blips/radar_pickup_hidden.png
+473	radar_warehouse	https://docs-backend.fivem.net/blips/radar_warehouse.png
+474	radar_warehouse_for_sale	https://docs-backend.fivem.net/blips/radar_warehouse_for_sale.png
+475	radar_office	https://docs-backend.fivem.net/blips/radar_office.png
+476	radar_office_for_sale	https://docs-backend.fivem.net/blips/radar_office_for_sale.png
+477	radar_truck	https://docs-backend.fivem.net/blips/radar_truck.png
+478	radar_contraband	https://docs-backend.fivem.net/blips/radar_contraband.png
+479	radar_trailer	https://docs-backend.fivem.net/blips/radar_trailer.png
+480	radar_vip	https://docs-backend.fivem.net/blips/radar_vip.png
+481	radar_cargobob	https://docs-backend.fivem.net/blips/radar_cargobob.png
+482	radar_area_outline_blip	https://docs-backend.fivem.net/blips/radar_area_outline_blip.png
+483	radar_pickup_accelerator	https://docs-backend.fivem.net/blips/radar_pickup_accelerator.png
+484	radar_pickup_ghost	https://docs-backend.fivem.net/blips/radar_pickup_ghost.png
+485	radar_pickup_detonator	https://docs-backend.fivem.net/blips/radar_pickup_detonator.png
+486	radar_pickup_bomb	https://docs-backend.fivem.net/blips/radar_pickup_bomb.png
+487	radar_pickup_armoured	https://docs-backend.fivem.net/blips/radar_pickup_armoured.png
+488	radar_stunt	https://docs-backend.fivem.net/blips/radar_stunt.png
+489	radar_weapon_lives	https://docs-backend.fivem.net/blips/radar_weapon_lives.png
+490	radar_stunt_premium	https://docs-backend.fivem.net/blips/radar_stunt_premium.png
+491	radar_adversary	https://docs-backend.fivem.net/blips/radar_adversary.png
+492	radar_biker_clubhouse	https://docs-backend.fivem.net/blips/radar_biker_clubhouse.png
+493	radar_biker_caged_in	https://docs-backend.fivem.net/blips/radar_biker_caged_in.png
+494	radar_biker_turf_war	https://docs-backend.fivem.net/blips/radar_biker_turf_war.png
+495	radar_biker_joust	https://docs-backend.fivem.net/blips/radar_biker_joust.png
+496	radar_production_weed	https://docs-backend.fivem.net/blips/radar_production_weed.png
+497	radar_production_crack	https://docs-backend.fivem.net/blips/radar_production_crack.png
+498	radar_production_fake_id	https://docs-backend.fivem.net/blips/radar_production_fake_id.png
+499	radar_production_meth	https://docs-backend.fivem.net/blips/radar_production_meth.png
+500	radar_production_money	https://docs-backend.fivem.net/blips/radar_production_money.png
+501	radar_package	https://docs-backend.fivem.net/blips/radar_package.png
+502	radar_capture_1	https://docs-backend.fivem.net/blips/radar_capture_1.png
+503	radar_capture_2	https://docs-backend.fivem.net/blips/radar_capture_2.png
+504	radar_capture_3	https://docs-backend.fivem.net/blips/radar_capture_3.png
+505	radar_capture_4	https://docs-backend.fivem.net/blips/radar_capture_4.png
+506	radar_capture_5	https://docs-backend.fivem.net/blips/radar_capture_5.png
+507	radar_capture_6	https://docs-backend.fivem.net/blips/radar_capture_6.png
+508	radar_capture_7	https://docs-backend.fivem.net/blips/radar_capture_7.png
+509	radar_capture_8	https://docs-backend.fivem.net/blips/radar_capture_8.png
+510	radar_capture_9	https://docs-backend.fivem.net/blips/radar_capture_9.png
+511	radar_capture_10	https://docs-backend.fivem.net/blips/radar_capture_10.png
+512	radar_quad	https://docs-backend.fivem.net/blips/radar_quad.png
+513	radar_bus	https://docs-backend.fivem.net/blips/radar_bus.png
+514	radar_drugs_package	https://docs-backend.fivem.net/blips/radar_drugs_package.png
+515	radar_pickup_jump	https://docs-backend.fivem.net/blips/radar_pickup_jump.png
+516	radar_adversary_4	https://docs-backend.fivem.net/blips/radar_adversary_4.png
+517	radar_adversary_8	https://docs-backend.fivem.net/blips/radar_adversary_8.png
+518	radar_adversary_10	https://docs-backend.fivem.net/blips/radar_adversary_10.png
+519	radar_adversary_12	https://docs-backend.fivem.net/blips/radar_adversary_12.png
+520	radar_adversary_16	https://docs-backend.fivem.net/blips/radar_adversary_16.png
+521	radar_laptop	https://docs-backend.fivem.net/blips/radar_laptop.png
+522	radar_pickup_deadline	https://docs-backend.fivem.net/blips/radar_pickup_deadline.png
+523	radar_sports_car	https://docs-backend.fivem.net/blips/radar_sports_car.png
+524	radar_warehouse_vehicle	https://docs-backend.fivem.net/blips/radar_warehouse_vehicle.png
+525	radar_reg_papers	https://docs-backend.fivem.net/blips/radar_reg_papers.png
+526	radar_police_station_dropoff	https://docs-backend.fivem.net/blips/radar_police_station_dropoff.png
+527	radar_junkyard	https://docs-backend.fivem.net/blips/radar_junkyard.png
+528	radar_ex_vech_1	https://docs-backend.fivem.net/blips/radar_ex_vech_1.png
+529	radar_ex_vech_2	https://docs-backend.fivem.net/blips/radar_ex_vech_2.png
+530	radar_ex_vech_3	https://docs-backend.fivem.net/blips/radar_ex_vech_3.png
+531	radar_ex_vech_4	https://docs-backend.fivem.net/blips/radar_ex_vech_4.png
+532	radar_ex_vech_5	https://docs-backend.fivem.net/blips/radar_ex_vech_5.png
+533	radar_ex_vech_6	https://docs-backend.fivem.net/blips/radar_ex_vech_6.png
+534	radar_ex_vech_7	https://docs-backend.fivem.net/blips/radar_ex_vech_7.png
+535	radar_target_a	https://docs-backend.fivem.net/blips/radar_target_a.png
+536	radar_target_b	https://docs-backend.fivem.net/blips/radar_target_b.png
+537	radar_target_c	https://docs-backend.fivem.net/blips/radar_target_c.png
+538	radar_target_d	https://docs-backend.fivem.net/blips/radar_target_d.png
+539	radar_target_e	https://docs-backend.fivem.net/blips/radar_target_e.png
+540	radar_target_f	https://docs-backend.fivem.net/blips/radar_target_f.png
+541	radar_target_g	https://docs-backend.fivem.net/blips/radar_target_g.png
+542	radar_target_h	https://docs-backend.fivem.net/blips/radar_target_h.png
+543	radar_jugg	https://docs-backend.fivem.net/blips/radar_jugg.png
+544	radar_pickup_repair	https://docs-backend.fivem.net/blips/radar_pickup_repair.png
+545	radar_steeringwheel	https://docs-backend.fivem.net/blips/radar_steeringwheel.png
+546	radar_trophy	https://docs-backend.fivem.net/blips/radar_trophy.png
+547	radar_pickup_rocket_boost	https://docs-backend.fivem.net/blips/radar_pickup_rocket_boost.png
+548	radar_pickup_homing_rocket	https://docs-backend.fivem.net/blips/radar_pickup_homing_rocket.png
+549	radar_pickup_machinegun	https://docs-backend.fivem.net/blips/radar_pickup_machinegun.png
+550	radar_pickup_parachute	https://docs-backend.fivem.net/blips/radar_pickup_parachute.png
+551	radar_pickup_time_5	https://docs-backend.fivem.net/blips/radar_pickup_time_5.png
+552	radar_pickup_time_10	https://docs-backend.fivem.net/blips/radar_pickup_time_10.png
+553	radar_pickup_time_15	https://docs-backend.fivem.net/blips/radar_pickup_time_15.png
+554	radar_pickup_time_20	https://docs-backend.fivem.net/blips/radar_pickup_time_20.png
+555	radar_pickup_time_30	https://docs-backend.fivem.net/blips/radar_pickup_time_30.png
+556	radar_supplies	https://docs-backend.fivem.net/blips/radar_supplies.png
+557	radar_property_bunker	https://docs-backend.fivem.net/blips/radar_property_bunker.png
+558	radar_gr_wvm_1	https://docs-backend.fivem.net/blips/radar_gr_wvm_1.png
+559	radar_gr_wvm_2	https://docs-backend.fivem.net/blips/radar_gr_wvm_2.png
+560	radar_gr_wvm_3	https://docs-backend.fivem.net/blips/radar_gr_wvm_3.png
+561	radar_gr_wvm_4	https://docs-backend.fivem.net/blips/radar_gr_wvm_4.png
+562	radar_gr_wvm_5	https://docs-backend.fivem.net/blips/radar_gr_wvm_5.png
+563	radar_gr_wvm_6	https://docs-backend.fivem.net/blips/radar_gr_wvm_6.png
+564	radar_gr_covert_ops	https://docs-backend.fivem.net/blips/radar_gr_covert_ops.png
+565	radar_adversary_bunker	https://docs-backend.fivem.net/blips/radar_adversary_bunker.png
+566	radar_gr_moc_upgrade	https://docs-backend.fivem.net/blips/radar_gr_moc_upgrade.png
+567	radar_gr_w_upgrade	https://docs-backend.fivem.net/blips/radar_gr_w_upgrade.png
+568	radar_sm_cargo	https://docs-backend.fivem.net/blips/radar_sm_cargo.png
+569	radar_sm_hangar	https://docs-backend.fivem.net/blips/radar_sm_hangar.png
+570	radar_tf_checkpoint	https://docs-backend.fivem.net/blips/radar_tf_checkpoint.png
+571	radar_race_tf	https://docs-backend.fivem.net/blips/radar_race_tf.png
+572	radar_sm_wp1	https://docs-backend.fivem.net/blips/radar_sm_wp1.png
+573	radar_sm_wp2	https://docs-backend.fivem.net/blips/radar_sm_wp2.png
+574	radar_sm_wp3	https://docs-backend.fivem.net/blips/radar_sm_wp3.png
+575	radar_sm_wp4	https://docs-backend.fivem.net/blips/radar_sm_wp4.png
+576	radar_sm_wp5	https://docs-backend.fivem.net/blips/radar_sm_wp5.png
+577	radar_sm_wp6	https://docs-backend.fivem.net/blips/radar_sm_wp6.png
+578	radar_sm_wp7	https://docs-backend.fivem.net/blips/radar_sm_wp7.png
+579	radar_sm_wp8	https://docs-backend.fivem.net/blips/radar_sm_wp8.png
+580	radar_sm_wp9	https://docs-backend.fivem.net/blips/radar_sm_wp9.png
+581	radar_sm_wp10	https://docs-backend.fivem.net/blips/radar_sm_wp10.png
+582	radar_sm_wp11	https://docs-backend.fivem.net/blips/radar_sm_wp11.png
+583	radar_sm_wp12	https://docs-backend.fivem.net/blips/radar_sm_wp12.png
+584	radar_sm_wp13	https://docs-backend.fivem.net/blips/radar_sm_wp13.png
+585	radar_sm_wp14	https://docs-backend.fivem.net/blips/radar_sm_wp14.png
+586	radar_nhp_bag	https://docs-backend.fivem.net/blips/radar_nhp_bag.png
+587	radar_nhp_chest	https://docs-backend.fivem.net/blips/radar_nhp_chest.png
+588	radar_nhp_orbit	https://docs-backend.fivem.net/blips/radar_nhp_orbit.png
+589	radar_nhp_veh1	https://docs-backend.fivem.net/blips/radar_nhp_veh1.png
+590	radar_nhp_base	https://docs-backend.fivem.net/blips/radar_nhp_base.png
+591	radar_nhp_overlay	https://docs-backend.fivem.net/blips/radar_nhp_overlay.png
+592	radar_nhp_turret	https://docs-backend.fivem.net/blips/radar_nhp_turret.png
+593	radar_nhp_mg_firewall	https://docs-backend.fivem.net/blips/radar_nhp_mg_firewall.png
+594	radar_nhp_mg_node	https://docs-backend.fivem.net/blips/radar_nhp_mg_node.png
+595	radar_nhp_wp1	https://docs-backend.fivem.net/blips/radar_nhp_wp1.png
+596	radar_nhp_wp2	https://docs-backend.fivem.net/blips/radar_nhp_wp2.png
+597	radar_nhp_wp3	https://docs-backend.fivem.net/blips/radar_nhp_wp3.png
+598	radar_nhp_wp4	https://docs-backend.fivem.net/blips/radar_nhp_wp4.png
+599	radar_nhp_wp5	https://docs-backend.fivem.net/blips/radar_nhp_wp5.png
+600	radar_nhp_wp6	https://docs-backend.fivem.net/blips/radar_nhp_wp6.png
+601	radar_nhp_wp7	https://docs-backend.fivem.net/blips/radar_nhp_wp7.png
+602	radar_nhp_wp8	https://docs-backend.fivem.net/blips/radar_nhp_wp8.png
+603	radar_nhp_wp9	https://docs-backend.fivem.net/blips/radar_nhp_wp9.png
+604	radar_nhp_cctv	https://docs-backend.fivem.net/blips/radar_nhp_cctv.png
+605	radar_nhp_starterpack	https://docs-backend.fivem.net/blips/radar_nhp_starterpack.png
+606	radar_nhp_turret_console	https://docs-backend.fivem.net/blips/radar_nhp_turret_console.png
+607	radar_nhp_mg_mir_rotate	https://docs-backend.fivem.net/blips/radar_nhp_mg_mir_rotate.png
+608	radar_nhp_mg_mir_static	https://docs-backend.fivem.net/blips/radar_nhp_mg_mir_static.png
+609	radar_nhp_mg_proxy	https://docs-backend.fivem.net/blips/radar_nhp_mg_proxy.png
+610	radar_acsr_race_target	https://docs-backend.fivem.net/blips/radar_acsr_race_target.png
+611	radar_acsr_race_hotring	https://docs-backend.fivem.net/blips/radar_acsr_race_hotring.png
+612	radar_acsr_wp1	https://docs-backend.fivem.net/blips/radar_acsr_wp1.png
+613	radar_acsr_wp2	https://docs-backend.fivem.net/blips/radar_acsr_wp2.png
+614	radar_bat_club_property	https://docs-backend.fivem.net/blips/radar_bat_club_property.png
+615	radar_bat_cargo	https://docs-backend.fivem.net/blips/radar_bat_cargo.png
+616	radar_bat_truck	https://docs-backend.fivem.net/blips/radar_bat_truck.png
+617	radar_bat_hack_jewel	https://docs-backend.fivem.net/blips/radar_bat_hack_jewel.png
+618	radar_bat_hack_gold	https://docs-backend.fivem.net/blips/radar_bat_hack_gold.png
+619	radar_bat_keypad	https://docs-backend.fivem.net/blips/radar_bat_keypad.png
+620	radar_bat_hack_target	https://docs-backend.fivem.net/blips/radar_bat_hack_target.png
+621	radar_pickup_dtb_health	https://docs-backend.fivem.net/blips/radar_pickup_dtb_health.png
+622	radar_pickup_dtb_blast_increase	https://docs-backend.fivem.net/blips/radar_pickup_dtb_blast_increase.png
+623	radar_pickup_dtb_blast_decrease	https://docs-backend.fivem.net/blips/radar_pickup_dtb_blast_decrease.png
+624	radar_pickup_dtb_bomb_increase	https://docs-backend.fivem.net/blips/radar_pickup_dtb_bomb_increase.png
+625	radar_pickup_dtb_bomb_decrease	https://docs-backend.fivem.net/blips/radar_pickup_dtb_bomb_decrease.png
+626	radar_bat_rival_club	https://docs-backend.fivem.net/blips/radar_bat_rival_club.png
+627	radar_bat_drone	https://docs-backend.fivem.net/blips/radar_bat_drone.png
+628	radar_bat_cash_reg	https://docs-backend.fivem.net/blips/radar_bat_cash_reg.png
+629	radar_cctv	https://docs-backend.fivem.net/blips/radar_cctv.png
+630	radar_bat_assassinate	https://docs-backend.fivem.net/blips/radar_bat_assassinate.png
+631	radar_bat_pbus	https://docs-backend.fivem.net/blips/radar_bat_pbus.png
+632	radar_bat_wp1	https://docs-backend.fivem.net/blips/radar_bat_wp1.png
+633	radar_bat_wp2	https://docs-backend.fivem.net/blips/radar_bat_wp2.png
+634	radar_bat_wp3	https://docs-backend.fivem.net/blips/radar_bat_wp3.png
+635	radar_bat_wp4	https://docs-backend.fivem.net/blips/radar_bat_wp4.png
+636	radar_bat_wp5	https://docs-backend.fivem.net/blips/radar_bat_wp5.png
+637	radar_bat_wp6	https://docs-backend.fivem.net/blips/radar_bat_wp6.png
+638	radar_blimp_2	https://docs-backend.fivem.net/blips/radar_blimp_2.png
+639	radar_oppressor_2	https://docs-backend.fivem.net/blips/radar_oppressor_2.png
+640	radar_bat_wp7	https://docs-backend.fivem.net/blips/radar_bat_wp7.png
+641	radar_arena_series	https://docs-backend.fivem.net/blips/radar_arena_series.png
+642	radar_arena_premium	https://docs-backend.fivem.net/blips/radar_arena_premium.png
+643	radar_arena_workshop	https://docs-backend.fivem.net/blips/radar_arena_workshop.png
+644	radar_race_wars	https://docs-backend.fivem.net/blips/radar_race_wars.png
+645	radar_arena_turret	https://docs-backend.fivem.net/blips/radar_arena_turret.png
+646	radar_arena_rc_car	https://docs-backend.fivem.net/blips/radar_arena_rc_car.png
+647	radar_arena_rc_workshop	https://docs-backend.fivem.net/blips/radar_arena_rc_workshop.png
+648	radar_arena_trap_fire	https://docs-backend.fivem.net/blips/radar_arena_trap_fire.png
+649	radar_arena_trap_flip	https://docs-backend.fivem.net/blips/radar_arena_trap_flip.png
+650	radar_arena_trap_sea	https://docs-backend.fivem.net/blips/radar_arena_trap_sea.png
+651	radar_arena_trap_turn	https://docs-backend.fivem.net/blips/radar_arena_trap_turn.png
+652	radar_arena_trap_pit	https://docs-backend.fivem.net/blips/radar_arena_trap_pit.png
+653	radar_arena_trap_mine	https://docs-backend.fivem.net/blips/radar_arena_trap_mine.png
+654	radar_arena_trap_bomb	https://docs-backend.fivem.net/blips/radar_arena_trap_bomb.png
+655	radar_arena_trap_wall	https://docs-backend.fivem.net/blips/radar_arena_trap_wall.png
+656	radar_arena_trap_brd	https://docs-backend.fivem.net/blips/radar_arena_trap_brd.png
+657	radar_arena_trap_sbrd	https://docs-backend.fivem.net/blips/radar_arena_trap_sbrd.png
+658	radar_arena_bruiser	https://docs-backend.fivem.net/blips/radar_arena_bruiser.png
+659	radar_arena_brutus	https://docs-backend.fivem.net/blips/radar_arena_brutus.png
+660	radar_arena_cerberus	https://docs-backend.fivem.net/blips/radar_arena_cerberus.png
+661	radar_arena_deathbike	https://docs-backend.fivem.net/blips/radar_arena_deathbike.png
+662	radar_arena_dominator	https://docs-backend.fivem.net/blips/radar_arena_dominator.png
+663	radar_arena_impaler	https://docs-backend.fivem.net/blips/radar_arena_impaler.png
+664	radar_arena_imperator	https://docs-backend.fivem.net/blips/radar_arena_imperator.png
+665	radar_arena_issi	https://docs-backend.fivem.net/blips/radar_arena_issi.png
+666	radar_arena_sasquatch	https://docs-backend.fivem.net/blips/radar_arena_sasquatch.png
+667	radar_arena_scarab	https://docs-backend.fivem.net/blips/radar_arena_scarab.png
+668	radar_arena_slamvan	https://docs-backend.fivem.net/blips/radar_arena_slamvan.png
+669	radar_arena_zr380	https://docs-backend.fivem.net/blips/radar_arena_zr380.png
+670	radar_ap	https://docs-backend.fivem.net/blips/radar_ap.png
+671	radar_comic_store	https://docs-backend.fivem.net/blips/radar_comic_store.png
+672	radar_cop_car	https://docs-backend.fivem.net/blips/radar_cop_car.png
+673	radar_rc_time_trials	https://docs-backend.fivem.net/blips/radar_rc_time_trials.png
+674	radar_king_of_the_hill	https://docs-backend.fivem.net/blips/radar_king_of_the_hill.png
+675	radar_king_of_the_hill_teams	https://docs-backend.fivem.net/blips/radar_king_of_the_hill_teams.png
+676	radar_rucksack	https://docs-backend.fivem.net/blips/radar_rucksack.png
+677	radar_shipping_container	https://docs-backend.fivem.net/blips/radar_shipping_container.png
+678	radar_agatha	https://docs-backend.fivem.net/blips/radar_agatha.png
+679	radar_casino	https://docs-backend.fivem.net/blips/radar_casino.png
+680	radar_casino_table_games	https://docs-backend.fivem.net/blips/radar_casino_table_games.png
+681	radar_casino_wheel	https://docs-backend.fivem.net/blips/radar_casino_wheel.png
+682	radar_casino_concierge	https://docs-backend.fivem.net/blips/radar_casino_concierge.png
+683	radar_casino_chips	https://docs-backend.fivem.net/blips/radar_casino_chips.png
+684	radar_casino_horse_racing	https://docs-backend.fivem.net/blips/radar_casino_horse_racing.png
+685	radar_adversary_featured	https://docs-backend.fivem.net/blips/radar_adversary_featured.png
+686	radar_roulette_1	https://docs-backend.fivem.net/blips/radar_roulette_1.png
+687	radar_roulette_2	https://docs-backend.fivem.net/blips/radar_roulette_2.png
+688	radar_roulette_3	https://docs-backend.fivem.net/blips/radar_roulette_3.png
+689	radar_roulette_4	https://docs-backend.fivem.net/blips/radar_roulette_4.png
+690	radar_roulette_5	https://docs-backend.fivem.net/blips/radar_roulette_5.png
+691	radar_roulette_6	https://docs-backend.fivem.net/blips/radar_roulette_6.png
+692	radar_roulette_7	https://docs-backend.fivem.net/blips/radar_roulette_7.png
+693	radar_roulette_8	https://docs-backend.fivem.net/blips/radar_roulette_8.png
+694	radar_roulette_9	https://docs-backend.fivem.net/blips/radar_roulette_9.png
+695	radar_roulette_10	https://docs-backend.fivem.net/blips/radar_roulette_10.png
+696	radar_roulette_11	https://docs-backend.fivem.net/blips/radar_roulette_11.png
+697	radar_roulette_12	https://docs-backend.fivem.net/blips/radar_roulette_12.png
+698	radar_roulette_13	https://docs-backend.fivem.net/blips/radar_roulette_13.png
+699	radar_roulette_14	https://docs-backend.fivem.net/blips/radar_roulette_14.png
+700	radar_roulette_15	https://docs-backend.fivem.net/blips/radar_roulette_15.png
+701	radar_roulette_16	https://docs-backend.fivem.net/blips/radar_roulette_16.png
+702	radar_roulette_17	https://docs-backend.fivem.net/blips/radar_roulette_17.png
+703	radar_roulette_18	https://docs-backend.fivem.net/blips/radar_roulette_18.png
+704	radar_roulette_19	https://docs-backend.fivem.net/blips/radar_roulette_19.png
+705	radar_roulette_20	https://docs-backend.fivem.net/blips/radar_roulette_20.png
+706	radar_roulette_21	https://docs-backend.fivem.net/blips/radar_roulette_21.png
+707	radar_roulette_22	https://docs-backend.fivem.net/blips/radar_roulette_22.png
+708	radar_roulette_23	https://docs-backend.fivem.net/blips/radar_roulette_23.png
+709	radar_roulette_24	https://docs-backend.fivem.net/blips/radar_roulette_24.png
+710	radar_roulette_25	https://docs-backend.fivem.net/blips/radar_roulette_25.png
+711	radar_roulette_26	https://docs-backend.fivem.net/blips/radar_roulette_26.png
+712	radar_roulette_27	https://docs-backend.fivem.net/blips/radar_roulette_27.png
+713	radar_roulette_28	https://docs-backend.fivem.net/blips/radar_roulette_28.png
+714	radar_roulette_29	https://docs-backend.fivem.net/blips/radar_roulette_29.png
+715	radar_roulette_30	https://docs-backend.fivem.net/blips/radar_roulette_30.png
+716	radar_roulette_31	https://docs-backend.fivem.net/blips/radar_roulette_31.png
+717	radar_roulette_32	https://docs-backend.fivem.net/blips/radar_roulette_32.png
+718	radar_roulette_33	https://docs-backend.fivem.net/blips/radar_roulette_33.png
+719	radar_roulette_34	https://docs-backend.fivem.net/blips/radar_roulette_34.png
+720	radar_roulette_35	https://docs-backend.fivem.net/blips/radar_roulette_35.png
+721	radar_roulette_36	https://docs-backend.fivem.net/blips/radar_roulette_36.png
+722	radar_roulette_0	https://docs-backend.fivem.net/blips/radar_roulette_0.png
+723	radar_roulette_00	https://docs-backend.fivem.net/blips/radar_roulette_00.png
+724	radar_limo	https://docs-backend.fivem.net/blips/radar_limo.png
+725	radar_weapon_alien	https://docs-backend.fivem.net/blips/radar_weapon_alien.png
+726	radar_race_open_wheel	https://docs-backend.fivem.net/blips/radar_race_open_wheel.png
+727	radar_rappel	https://docs-backend.fivem.net/blips/radar_rappel.png
+728	radar_swap_car	https://docs-backend.fivem.net/blips/radar_swap_car.png
+729	radar_scuba_gear	https://docs-backend.fivem.net/blips/radar_scuba_gear.png
+730	radar_cpanel_1	https://docs-backend.fivem.net/blips/radar_cpanel_1.png
+731	radar_cpanel_2	https://docs-backend.fivem.net/blips/radar_cpanel_2.png
+732	radar_cpanel_3	https://docs-backend.fivem.net/blips/radar_cpanel_3.png
+733	radar_cpanel_4	https://docs-backend.fivem.net/blips/radar_cpanel_4.png
+734	radar_snow_truck	https://docs-backend.fivem.net/blips/radar_snow_truck.png
+735	radar_buggy_1	https://docs-backend.fivem.net/blips/radar_buggy_1.png
+736	radar_buggy_2	https://docs-backend.fivem.net/blips/radar_buggy_2.png
+737	radar_zhaba	https://docs-backend.fivem.net/blips/radar_zhaba.png
+738	radar_gerald	https://docs-backend.fivem.net/blips/radar_gerald.png
+739	radar_ron	https://docs-backend.fivem.net/blips/radar_ron.png
+740	radar_arcade	https://docs-backend.fivem.net/blips/radar_arcade.png
+741	radar_drone_controls	https://docs-backend.fivem.net/blips/radar_drone_controls.png
+742	radar_rc_tank	https://docs-backend.fivem.net/blips/radar_rc_tank.png
+743	radar_stairs	https://docs-backend.fivem.net/blips/radar_stairs.png
+744	radar_camera_2	https://docs-backend.fivem.net/blips/radar_camera_2.png
+745	radar_winky	https://docs-backend.fivem.net/blips/radar_winky.png
+746	radar_mini_sub	https://docs-backend.fivem.net/blips/radar_mini_sub.png
+747	radar_kart_retro	https://docs-backend.fivem.net/blips/radar_kart_retro.png
+748	radar_kart_modern	https://docs-backend.fivem.net/blips/radar_kart_modern.png
+749	radar_military_quad	https://docs-backend.fivem.net/blips/radar_military_quad.png
+750	radar_military_truck	https://docs-backend.fivem.net/blips/radar_military_truck.png
+751	radar_ship_wheel	https://docs-backend.fivem.net/blips/radar_ship_wheel.png
+752	radar_ufo	https://docs-backend.fivem.net/blips/radar_ufo.png
+753	radar_seasparrow2	https://docs-backend.fivem.net/blips/radar_seasparrow2.png
+754	radar_dinghy2	https://docs-backend.fivem.net/blips/radar_dinghy2.png
+755	radar_patrol_boat	https://docs-backend.fivem.net/blips/radar_patrol_boat.png
+756	radar_retro_sports_car	https://docs-backend.fivem.net/blips/radar_retro_sports_car.png
+757	radar_squadee	https://docs-backend.fivem.net/blips/radar_squadee.png
+758	radar_folding_wing_jet	https://docs-backend.fivem.net/blips/radar_folding_wing_jet.png
+759	radar_valkyrie2	https://docs-backend.fivem.net/blips/radar_valkyrie2.png
+760	radar_sub2	https://docs-backend.fivem.net/blips/radar_sub2.png
+761	radar_bolt_cutters	https://docs-backend.fivem.net/blips/radar_bolt_cutters.png
+762	radar_rappel_gear	https://docs-backend.fivem.net/blips/radar_rappel_gear.png
+763	radar_keycard	https://docs-backend.fivem.net/blips/radar_keycard.png
+764	radar_password	https://docs-backend.fivem.net/blips/radar_password.png
+765	radar_island_heist_prep	https://docs-backend.fivem.net/blips/radar_island_heist_prep.png
+766	radar_island_party	https://docs-backend.fivem.net/blips/radar_island_party.png
+767	radar_control_tower	https://docs-backend.fivem.net/blips/radar_control_tower.png
+768	radar_underwater_gate	https://docs-backend.fivem.net/blips/radar_underwater_gate.png
+769	radar_power_switch	https://docs-backend.fivem.net/blips/radar_power_switch.png
+770	radar_compound_gate	https://docs-backend.fivem.net/blips/radar_compound_gate.png
+771	radar_rappel_point	https://docs-backend.fivem.net/blips/radar_rappel_point.png
+772	radar_keypad	https://docs-backend.fivem.net/blips/radar_keypad.png
+773	radar_sub_controls	https://docs-backend.fivem.net/blips/radar_sub_controls.png
+774	radar_sub_periscope	https://docs-backend.fivem.net/blips/radar_sub_periscope.png
+775	radar_sub_missile	https://docs-backend.fivem.net/blips/radar_sub_missile.png
+776	radar_painting	https://docs-backend.fivem.net/blips/radar_painting.png
+777	radar_car_meet	https://docs-backend.fivem.net/blips/radar_car_meet.png
+778	radar_car_test_area	https://docs-backend.fivem.net/blips/radar_car_test_area.png
+779	radar_auto_shop_property	https://docs-backend.fivem.net/blips/radar_auto_shop_property.png
+780	radar_docks_export	https://docs-backend.fivem.net/blips/radar_docks_export.png
+781	radar_prize_car	https://docs-backend.fivem.net/blips/radar_prize_car.png
+782	radar_test_car	https://docs-backend.fivem.net/blips/radar_test_car.png
+783	radar_car_robbery_board	https://docs-backend.fivem.net/blips/radar_car_robbery_board.png
+784	radar_car_robbery_prep	https://docs-backend.fivem.net/blips/radar_car_robbery_prep.png
+785	radar_street_race_series	https://docs-backend.fivem.net/blips/radar_street_race_series.png
+786	radar_pursuit_series	https://docs-backend.fivem.net/blips/radar_pursuit_series.png
+787	radar_car_meet_organiser	https://docs-backend.fivem.net/blips/radar_car_meet_organiser.png
+788	radar_securoserv	https://docs-backend.fivem.net/blips/radar_securoserv.png
+789	radar_bounty_collectibles	https://docs-backend.fivem.net/blips/radar_bounty_collectibles.png
+790	radar_movie_collectibles	https://docs-backend.fivem.net/blips/radar_movie_collectibles.png
+791	radar_trailer_ramp	https://docs-backend.fivem.net/blips/radar_trailer_ramp.png
+792	radar_race_organiser	https://docs-backend.fivem.net/blips/radar_race_organiser.png
+793	radar_chalkboard_list	https://docs-backend.fivem.net/blips/radar_chalkboard_list.png
+794	radar_export_vehicle	https://docs-backend.fivem.net/blips/radar_export_vehicle.png
+795	radar_train	https://docs-backend.fivem.net/blips/radar_train.png
+796	radar_heist_diamond	https://docs-backend.fivem.net/blips/radar_heist_diamond.png
+797	radar_heist_doomsday	https://docs-backend.fivem.net/blips/radar_heist_doomsday.png
+798	radar_heist_island	https://docs-backend.fivem.net/blips/radar_heist_island.png
+799	radar_slamvan2	https://docs-backend.fivem.net/blips/radar_slamvan2.png
+800	radar_crusader	https://docs-backend.fivem.net/blips/radar_crusader.png
+801	radar_construction_outfit	https://docs-backend.fivem.net/blips/radar_construction_outfit.png
+802	radar_overlay_jammed	https://docs-backend.fivem.net/blips/radar_overlay_jammed.png
+803	radar_heist_island_unavailable	https://docs-backend.fivem.net/blips/radar_heist_island_unavailable.png
+804	radar_heist_diamond_unavailable	https://docs-backend.fivem.net/blips/radar_heist_diamond_unavailable.png
+805	radar_heist_doomsday_unavailable	https://docs-backend.fivem.net/blips/radar_heist_doomsday_unavailable.png
+806	radar_placeholder_7	https://docs-backend.fivem.net/blips/radar_placeholder_7.png
+807	radar_placeholder_8	https://docs-backend.fivem.net/blips/radar_placeholder_8.png
+808	radar_placeholder_9	https://docs-backend.fivem.net/blips/radar_placeholder_9.png
+809	radar_featured_series	https://docs-backend.fivem.net/blips/radar_featured_series.png
+810	radar_vehicle_for_sale	https://docs-backend.fivem.net/blips/radar_vehicle_for_sale.png
+811	radar_van_keys	https://docs-backend.fivem.net/blips/radar_van_keys.png
+812	radar_suv_service	https://docs-backend.fivem.net/blips/radar_suv_service.png
+813	radar_security_contract	https://docs-backend.fivem.net/blips/radar_security_contract.png
+814	radar_safe	https://docs-backend.fivem.net/blips/radar_safe.png
+815	radar_ped_r	https://docs-backend.fivem.net/blips/radar_ped_r.png
+816	radar_ped_e	https://docs-backend.fivem.net/blips/radar_ped_e.png
+817	radar_payphone	https://docs-backend.fivem.net/blips/radar_payphone.png
+818	radar_patriot3	https://docs-backend.fivem.net/blips/radar_patriot3.png
+819	radar_music_studio	https://docs-backend.fivem.net/blips/radar_music_studio.png
+820	radar_jubilee	https://docs-backend.fivem.net/blips/radar_jubilee.png
+821	radar_granger2	https://docs-backend.fivem.net/blips/radar_granger2.png
+822	radar_explosive_charge	https://docs-backend.fivem.net/blips/radar_explosive_charge.png
+823	radar_deity	https://docs-backend.fivem.net/blips/radar_deity.png
+824	radar_d_champion	https://docs-backend.fivem.net/blips/radar_d_champion.png
+825	radar_buffalo4	https://docs-backend.fivem.net/blips/radar_buffalo4.png
+826	radar_agency	https://docs-backend.fivem.net/blips/radar_agency.png
+827	radar_biker_bar	https://docs-backend.fivem.net/blips/radar_biker_bar.png
+828	radar_simeon_overlay	https://docs-backend.fivem.net/blips/radar_simeon_overlay.png
+829	radar_junk_skydive	https://docs-backend.fivem.net/blips/radar_junk_skydive.png
+830	radar_luxury_car_showroom	https://docs-backend.fivem.net/blips/radar_luxury_car_showroom.png
+831	radar_car_showroom	https://docs-backend.fivem.net/blips/radar_car_showroom.png
+832	radar_car_showroom_simeon	https://docs-backend.fivem.net/blips/radar_car_showroom_simeon.png
+833	radar_flaming_skull	https://docs-backend.fivem.net/blips/radar_flaming_skull.png
+834	radar_weapon_ammo	https://docs-backend.fivem.net/blips/radar_weapon_ammo.png
+835	radar_community_series	https://docs-backend.fivem.net/blips/radar_community_series.png
+836	radar_cayo_series	https://docs-backend.fivem.net/blips/radar_cayo_series.png
+837	radar_clubhouse_contract	https://docs-backend.fivem.net/blips/radar_clubhouse_contract.png
+838	radar_agent_ulp	https://docs-backend.fivem.net/blips/radar_agent_ulp.png
+839	radar_acid	https://docs-backend.fivem.net/blips/radar_acid.png
+840	radar_acid_lab	https://docs-backend.fivem.net/blips/radar_acid_lab.png
+841	radar_dax_overlay	https://docs-backend.fivem.net/blips/radar_dax_overlay.png
+842	radar_dead_drop_package	https://docs-backend.fivem.net/blips/radar_dead_drop_package.png
+843	radar_downtown_cab	https://docs-backend.fivem.net/blips/radar_downtown_cab.png
+844	radar_gun_van	https://docs-backend.fivem.net/blips/radar_gun_van.png
+845	radar_stash_house	https://docs-backend.fivem.net/blips/radar_stash_house.png
+846	radar_tractor	https://docs-backend.fivem.net/blips/radar_tractor.png
+847	radar_warehouse_juggalo	https://docs-backend.fivem.net/blips/radar_warehouse_juggalo.png
+848	radar_warehouse_juggalo_dax	https://docs-backend.fivem.net/blips/radar_warehouse_juggalo_dax.png
+849	radar_weapon_crowbar	https://docs-backend.fivem.net/blips/radar_weapon_crowbar.png
+850	radar_duffel_bag	https://docs-backend.fivem.net/blips/radar_duffel_bag.png
+851	radar_oil_tanker	https://docs-backend.fivem.net/blips/radar_oil_tanker.png
+852	radar_acid_lab_tent	https://docs-backend.fivem.net/blips/radar_acid_lab_tent.png
+853	radar_van_burrito	https://docs-backend.fivem.net/blips/radar_van_burrito.png
+854	radar_acid_boost	https://docs-backend.fivem.net/blips/radar_acid_boost.png
+855	radar_ped_gang_leader	https://docs-backend.fivem.net/blips/radar_ped_gang_leader.png
+856	radar_multistorey_garage	https://docs-backend.fivem.net/blips/radar_multistorey_garage.png
+857	radar_seized_asset_sales	https://docs-backend.fivem.net/blips/radar_seized_asset_sales.png
+858	radar_cayo_attrition	https://docs-backend.fivem.net/blips/radar_cayo_attrition.png
+859	radar_bicycle	https://docs-backend.fivem.net/blips/radar_bicycle.png
+860	radar_bicycle_trial	https://docs-backend.fivem.net/blips/radar_bicycle_trial.png
+861	radar_raiju	https://docs-backend.fivem.net/blips/radar_raiju.png
+862	radar_conada2	https://docs-backend.fivem.net/blips/radar_conada2.png
+863	radar_overlay_ready_for_sell	https://docs-backend.fivem.net/blips/radar_overlay_ready_for_sell.png
+864	radar_overlay_missing_supplies	https://docs-backend.fivem.net/blips/radar_overlay_missing_supplies.png
+865	radar_streamer216	https://docs-backend.fivem.net/blips/radar_streamer216.png
+866	radar_signal_jammer	https://docs-backend.fivem.net/blips/radar_signal_jammer.png
+867	radar_salvage_yard	https://docs-backend.fivem.net/blips/radar_salvage_yard.png
+868	radar_robbery_prep_equipment	https://docs-backend.fivem.net/blips/radar_robbery_prep_equipment.png
+869	radar_robbery_prep_overlay	https://docs-backend.fivem.net/blips/radar_robbery_prep_overlay.png
+870	radar_yusuf	https://docs-backend.fivem.net/blips/radar_yusuf.png
+871	radar_vincent	https://docs-backend.fivem.net/blips/radar_vincent.png
+872	radar_vinewood_garage	https://docs-backend.fivem.net/blips/radar_vinewood_garage.png
+873	radar_lstb	https://docs-backend.fivem.net/blips/radar_lstb.png
+874	radar_cctv_workstation	https://docs-backend.fivem.net/blips/radar_cctv_workstation.png
+875	radar_hacking_device	https://docs-backend.fivem.net/blips/radar_hacking_device.png
+876	radar_race_drag	https://docs-backend.fivem.net/blips/radar_race_drag.png
+877	radar_race_drift	https://docs-backend.fivem.net/blips/radar_race_drift.png
+878	radar_casino_prep	https://docs-backend.fivem.net/blips/radar_casino_prep.png
+879	radar_planning_wall	https://docs-backend.fivem.net/blips/radar_planning_wall.png
+880	radar_weapon_crate	https://docs-backend.fivem.net/blips/radar_weapon_crate.png
+881	radar_weapon_snowball	https://docs-backend.fivem.net/blips/radar_weapon_snowball.png
+882	radar_train_signals_green	https://docs-backend.fivem.net/blips/radar_train_signals_green.png
+883	radar_train_signals_red	https://docs-backend.fivem.net/blips/radar_train_signals_red.png
+884	radar_office_transporter	https://docs-backend.fivem.net/blips/radar_office_transporter.png
+885	radar_yankton_survival	https://docs-backend.fivem.net/blips/radar_yankton_survival.png
+886	radar_daily_bounty	https://docs-backend.fivem.net/blips/radar_daily_bounty.png
+887	radar_bounty_target	https://docs-backend.fivem.net/blips/radar_bounty_target.png
+888	radar_filming_schedule	https://docs-backend.fivem.net/blips/radar_filming_schedule.png
+889	radar_pizza_this	https://docs-backend.fivem.net/blips/radar_pizza_this.png
+890	radar_aircraft_carrier	https://docs-backend.fivem.net/blips/radar_aircraft_carrier.png
+891	radar_weapon_emp	https://docs-backend.fivem.net/blips/radar_weapon_emp.png
+892	radar_maude_eccles	https://docs-backend.fivem.net/blips/radar_maude_eccles.png
+893	radar_bail_bonds_office	https://docs-backend.fivem.net/blips/radar_bail_bonds_office.png
+894	radar_weapon_emp_mine	https://docs-backend.fivem.net/blips/radar_weapon_emp_mine.png
+895	radar_zombie_disease	https://docs-backend.fivem.net/blips/radar_zombie_disease.png
+896	radar_zombie_proximity	https://docs-backend.fivem.net/blips/radar_zombie_proximity.png
+897	radar_zombie_fire	https://docs-backend.fivem.net/blips/radar_zombie_fire.png
+898	radar_animal_possessed	https://docs-backend.fivem.net/blips/radar_animal_possessed.png
+899	radar_mobile_phone	https://docs-backend.fivem.net/blips/radar_mobile_phone.png
+900	radar_garment_factory	https://docs-backend.fivem.net/blips/radar_garment_factory.png
+901	radar_garment_factory_for_sale	https://docs-backend.fivem.net/blips/radar_garment_factory_for_sale.png
+902	radar_garment_factory_equipment	https://docs-backend.fivem.net/blips/radar_garment_factory_equipment.png
+903	radar_field_hangar	https://docs-backend.fivem.net/blips/radar_field_hangar.png
+904	radar_field_hangar_for_sale	https://docs-backend.fivem.net/blips/radar_field_hangar_for_sale.png
+905	radar_cargobob_ch53	https://docs-backend.fivem.net/blips/radar_cargobob_ch53.png
+906	radar_chopper_lift_ammo	https://docs-backend.fivem.net/blips/radar_chopper_lift_ammo.png
+907	radar_chopper_lift_armor	https://docs-backend.fivem.net/blips/radar_chopper_lift_armor.png
+908	radar_chopper_lift_explosives	https://docs-backend.fivem.net/blips/radar_chopper_lift_explosives.png
+909	radar_chopper_lift_upgrade	https://docs-backend.fivem.net/blips/radar_chopper_lift_upgrade.png
+910	radar_chopper_lift_weapon	https://docs-backend.fivem.net/blips/radar_chopper_lift_weapon.png
+911	radar_cargo_ship	https://docs-backend.fivem.net/blips/radar_cargo_ship.png
+912	radar_submarine_missile	https://docs-backend.fivem.net/blips/radar_submarine_missile.png
+913	radar_propeller_engine	https://docs-backend.fivem.net/blips/radar_propeller_engine.png
+914	radar_shark	https://docs-backend.fivem.net/blips/radar_shark.png
+915	radar_fast_travel	https://docs-backend.fivem.net/blips/radar_fast_travel.png
+916	radar_plane_duster2	https://docs-backend.fivem.net/blips/radar_plane_duster2.png
+917	radar_plane_titan2	https://docs-backend.fivem.net/blips/radar_plane_titan2.png
+918	radar_collectible	https://docs-backend.fivem.net/blips/radar_collectible.png
+919	radar_field_hangar_discount	https://docs-backend.fivem.net/blips/radar_field_hangar_discount.png
+920	radar_garment_factory_discount	https://docs-backend.fivem.net/blips/radar_garment_factory_discount.png
+921	radar_weapon_gusenberg_sweeper	https://docs-backend.fivem.net/blips/radar_weapon_gusenberg_sweeper.png
+922	radar_weapon_tear_gas	https://docs-backend.fivem.net/blips/radar_weapon_tear_gas.png
+923	radar_dog	https://docs-backend.fivem.net/blips/radar_dog.png
+924	radar_bobcat_security	https://docs-backend.fivem.net/blips/radar_bobcat_security.png
+925	radar_smoke_shop	https://docs-backend.fivem.net/blips/radar_smoke_shop.png
+926	radar_smoke_shop_for_sale	https://docs-backend.fivem.net/blips/radar_smoke_shop_for_sale.png
+927	radar_smoke_shop_attention	https://docs-backend.fivem.net/blips/radar_smoke_shop_attention.png
+928	radar_helitours	https://docs-backend.fivem.net/blips/radar_helitours.png
+929	radar_helitours_for_sale	https://docs-backend.fivem.net/blips/radar_helitours_for_sale.png
+930	radar_helitours_attention	https://docs-backend.fivem.net/blips/radar_helitours_attention.png
+931	radar_car_wash_business	https://docs-backend.fivem.net/blips/radar_car_wash_business.png
+932	radar_car_wash_business_for_sale	https://docs-backend.fivem.net/blips/radar_car_wash_business_for_sale.png
+933	radar_car_wash_business_attention	https://docs-backend.fivem.net/blips/radar_car_wash_business_attention.png
+934	radar_attention	https://docs-backend.fivem.net/blips/radar_attention.png
+935	radar_alarm	https://docs-backend.fivem.net/blips/radar_alarm.png
+936	radar_helitours_discount	https://docs-backend.fivem.net/blips/radar_helitours_discount.png
+937	radar_smoke_shop_discount	https://docs-backend.fivem.net/blips/radar_smoke_shop_discount.png
+938	radar_car_wash_business_discount	https://docs-backend.fivem.net/blips/radar_car_wash_business_discount.png
+939	radar_real_estate	https://docs-backend.fivem.net/blips/radar_real_estate.png
+940	radar_medical_courier	https://docs-backend.fivem.net/blips/radar_medical_courier.png
+941	radar_gruppe_sechs	https://docs-backend.fivem.net/blips/radar_gruppe_sechs.png
+942	radar_fire_station	https://docs-backend.fivem.net/blips/radar_fire_station.png
+943	radar_fire_truck	https://docs-backend.fivem.net/blips/radar_fire_truck.png
+944	radar_alpha_mail	https://docs-backend.fivem.net/blips/radar_alpha_mail.png
+945	radar_ls_meteor	https://docs-backend.fivem.net/blips/radar_ls_meteor.png
+946	radar_four20_survival	https://docs-backend.fivem.net/blips/radar_four20_survival.png
+947	radar_community_mission_series	https://docs-backend.fivem.net/blips/radar_community_mission_series.png
+948	radar_property_mansion	https://docs-backend.fivem.net/blips/radar_property_mansion.png
+949	radar_ai_keypad	https://docs-backend.fivem.net/blips/radar_ai_keypad.png
+950	radar_taxi_self_drive	https://docs-backend.fivem.net/blips/radar_taxi_self_drive.png
+951	radar_train_subway	https://docs-backend.fivem.net/blips/radar_train_subway.png
+952	radar_trashbag	https://docs-backend.fivem.net/blips/radar_trashbag.png
+953	radar_mission_creator	https://docs-backend.fivem.net/blips/radar_mission_creator.png
+954	radar_cat	https://docs-backend.fivem.net/blips/radar_cat.png
+955	radar_mansion_ai_m	https://docs-backend.fivem.net/blips/radar_mansion_ai_m.png
+956	radar_mansion_ai_f	https://docs-backend.fivem.net/blips/radar_mansion_ai_f.png
+957	radar_mansion_ai_gang	https://docs-backend.fivem.net/blips/radar_mansion_ai_gang.png
+958	radar_heist_art_unavailable	https://docs-backend.fivem.net/blips/radar_heist_art_unavailable.png
+959	radar_heist_art	https://docs-backend.fivem.net/blips/radar_heist_art.png
+960	radar_property_mansion_art_heist	https://docs-backend.fivem.net/blips/radar_property_mansion_art_heist.png
+961	radar_art_heist_prep	https://docs-backend.fivem.net/blips/radar_art_heist_prep.png
+962	radar_manhole_key	https://docs-backend.fivem.net/blips/radar_manhole_key.png
+963	radar_buyers_request	https://docs-backend.fivem.net/blips/radar_buyers_request.png
+964	radar_armored_caracara	https://docs-backend.fivem.net/blips/radar_armored_caracara.png
+965	radar_witness	https://docs-backend.fivem.net/blips/radar_witness.png
