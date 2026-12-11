@@ -14,6 +14,8 @@ Click the map to add a blip, drag to pan, and scroll to zoom. Select a blip to e
 
 Use **Save TOML** to keep an editable project or **Open TOML** to load an existing CLI config. Choose **Export resource** and select your server's `resources` folder, then add `ensure my_blips` to `server.cfg` using the resource name shown by the editor.
 
+Select a blip and choose **Copy Lua** for a ready-to-paste client snippet. Open **Code** to preview and copy Lua, JavaScript, or a TOML entry for that blip.
+
 The editor loads the [GTA V road map](https://github.com/Rendererrr/gtaDiscoveryApi#world-map-domain) and [FiveM sprite previews](https://docs.fivem.net/docs/game-references/blips/) over HTTPS. The sprite catalog, coordinate grid, project files, and resource export work offline.
 
 ## Install the CLI

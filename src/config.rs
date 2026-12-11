@@ -110,7 +110,7 @@ impl Blip {
         }
     }
 
-    fn write_lua(&self, lua: &mut String) -> Result<()> {
+    pub fn validate(&self) -> Result<u16> {
         ensure!(
             !self.label.trim().is_empty() && !self.label.chars().any(char::is_control),
             "label must contain text and use no control characters"
@@ -125,12 +125,23 @@ impl Blip {
             "scale must be finite and greater than zero"
         );
 
-        let sprite = self.sprite.resolve()?;
+        self.sprite.resolve()
+    }
+
+    pub fn quoted_label(&self) -> String {
+        format!(
+            "\"{}\"",
+            self.label.replace('\\', "\\\\").replace('"', "\\\"")
+        )
+    }
+
+    fn write_lua(&self, lua: &mut String) -> Result<()> {
+        let sprite = self.validate()?;
         let [x, y, z] = self.coords;
-        let label = self.label.replace('\\', "\\\\").replace('"', "\\\"");
+        let label = self.quoted_label();
         writeln!(
             lua,
-            "    {{ x = {x:?}, y = {y:?}, z = {z:?}, sprite = {sprite}, color = {}, scale = {:?}, shortRange = {}, label = \"{label}\" }},",
+            "    {{ x = {x:?}, y = {y:?}, z = {z:?}, sprite = {sprite}, color = {}, scale = {:?}, shortRange = {}, label = {label} }},",
             self.color, self.scale, self.short_range
         )?;
         Ok(())

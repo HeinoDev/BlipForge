@@ -1,5 +1,6 @@
 #![cfg_attr(target_os = "windows", windows_subsystem = "windows")]
 
+mod creator;
 mod images;
 mod map;
 
@@ -30,6 +31,8 @@ struct Editor {
     images: Images,
     map: map::View,
     query: String,
+    code_open: bool,
+    format: creator::Format,
 }
 
 fn main() -> eframe::Result {
@@ -46,9 +49,14 @@ fn main() -> eframe::Result {
         Box::new(|cc| {
             cc.egui_ctx.set_visuals(egui::Visuals::dark());
             cc.egui_ctx.style_mut(|style| {
-                style.spacing.item_spacing = vec2(8.0, 8.0);
-                style.spacing.button_padding = vec2(9.0, 5.0);
-                style.visuals.selection.bg_fill = Color32::from_rgb(44, 80, 105);
+                style.spacing.item_spacing = vec2(8.0, 7.0);
+                style.spacing.button_padding = vec2(10.0, 6.0);
+                style.visuals.panel_fill = Color32::from_rgb(25, 30, 38);
+                style.visuals.window_fill = Color32::from_rgb(31, 37, 46);
+                style.visuals.faint_bg_color = Color32::from_rgb(31, 37, 46);
+                style.visuals.extreme_bg_color = Color32::from_rgb(17, 22, 29);
+                style.visuals.selection.bg_fill = Color32::from_rgb(44, 81, 103);
+                style.visuals.widgets.inactive.bg_fill = Color32::from_rgb(42, 49, 60);
             });
             Ok(Box::new(Editor::new(args.config.as_deref())))
         }),
@@ -72,6 +80,8 @@ impl Editor {
             images: Images::default(),
             map: map::View::default(),
             query: String::new(),
+            code_open: false,
+            format: creator::Format::default(),
         };
         if let Some(path) = path {
             let result = editor.open(path);
@@ -209,7 +219,14 @@ impl Editor {
             ui.heading("Blips");
             ui.weak(self.config.blips.len().to_string());
         });
-        if ui.button("Add at map center").clicked() {
+        if ui
+            .add_sized(
+                [ui.available_width(), 30.0],
+                egui::Button::new("+ Add blip"),
+            )
+            .on_hover_text("Place a blip at the center of the map")
+            .clicked()
+        {
             self.add_blip(self.map.center_world());
         }
         ui.separator();
@@ -218,144 +235,227 @@ impl Editor {
             .show(ui, |ui| {
                 for (index, blip) in self.config.blips.iter().enumerate() {
                     let color = self.color(blip.color);
-                    ui.horizontal(|ui| {
-                        swatch(ui, color);
-                        let label = if blip.label.trim().is_empty() {
-                            "Untitled"
-                        } else {
-                            &blip.label
-                        };
-                        if ui
-                            .selectable_label(self.selected == Some(index), label)
-                            .clicked()
-                        {
-                            self.selected = Some(index);
-                            self.query.clear();
-                            self.moving = false;
-                        }
-                    });
+                    let label = if blip.label.trim().is_empty() {
+                        "Untitled"
+                    } else {
+                        &blip.label
+                    };
+                    if creator::option(
+                        ui,
+                        label,
+                        self.selected == Some(index),
+                        creator::Mark::Color(color),
+                    )
+                    .on_hover_text(label)
+                    .clicked()
+                    {
+                        self.selected = Some(index);
+                        self.query.clear();
+                        self.moving = false;
+                    }
                 }
             });
     }
 
     fn inspector(&mut self, ui: &mut egui::Ui) {
-        ui.heading("Blip details");
+        ui.horizontal(|ui| {
+            ui.heading("Blip creator");
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                if ui
+                    .add_enabled(self.selected.is_some(), egui::Button::new("Code…"))
+                    .clicked()
+                {
+                    self.code_open = true;
+                }
+            });
+        });
         let Some(index) = self.selected else {
-            ui.weak("Select a blip or click the map to place one.");
+            ui.weak("Click the map to place a blip, or select one from the list.");
             return;
         };
+
         egui::ScrollArea::vertical()
             .auto_shrink(false)
             .show(ui, |ui| {
                 let blip = &mut self.config.blips[index];
-                ui.label("Label");
+                let selected_id = blip.sprite.resolve().ok();
+                let sprite = self
+                    .sprites
+                    .iter()
+                    .find(|entry| Some(entry.id) == selected_id);
+                let sprite_title = sprite.map_or_else(
+                    || "Choose a sprite".into(),
+                    |entry| format!("{} · {}", entry.id, sprite_name(entry.name)),
+                );
+                let color = self.colors.iter().find(|(id, _, _)| *id == blip.color);
+                let tint = color.map_or(Color32::WHITE, |(_, _, color)| *color);
+                let color_title = color.map_or_else(
+                    || blip.color.to_string(),
+                    |(id, name, _)| format!("{id} · {name}"),
+                );
+                let texture =
+                    sprite.and_then(|entry| self.images.texture(ui.ctx(), entry.image_url, false));
+                creator::preview(
+                    ui,
+                    texture,
+                    tint,
+                    blip.scale,
+                    if blip.label.trim().is_empty() {
+                        "Untitled".into()
+                    } else {
+                        blip.label.clone()
+                    },
+                    format!("{sprite_title}  /  {:.2}×", blip.scale),
+                );
+
+                ui.label("Name");
                 self.dirty |= ui
-                    .add(egui::TextEdit::singleline(&mut blip.label).desired_width(f32::INFINITY))
+                    .add_sized(
+                        [ui.available_width(), 30.0],
+                        egui::TextEdit::singleline(&mut blip.label),
+                    )
                     .changed();
-                ui.add_space(5.0);
-                ui.horizontal(|ui| {
-                    for (axis, coordinate) in ["X", "Y", "Z"].into_iter().zip(&mut blip.coords) {
-                        self.dirty |= ui
-                            .add(
-                                egui::DragValue::new(coordinate)
-                                    .speed(0.1)
-                                    .max_decimals(3)
-                                    .prefix(format!("{axis} ")),
-                            )
-                            .changed();
+
+                ui.label("Sprite");
+                creator::dropdown(ui, &sprite_title, |ui| {
+                    let query = ui.add_sized(
+                        [ui.available_width(), 28.0],
+                        egui::TextEdit::singleline(&mut self.query)
+                            .hint_text("Search by name or ID"),
+                    );
+                    let matches: Vec<_> = catalog::search(&self.query).collect();
+                    if matches.is_empty() {
+                        ui.weak("No matching sprites");
                     }
+                    let mut scroll = egui::ScrollArea::vertical().max_height(230.0);
+                    if query.changed() {
+                        scroll = scroll.vertical_scroll_offset(0.0);
+                    }
+                    scroll.show_rows(ui, 26.0, matches.len(), |ui, rows| {
+                        for entry in &matches[rows] {
+                            let texture = self
+                                .images
+                                .texture(ui.ctx(), entry.image_url, false)
+                                .map(egui::TextureHandle::id);
+                            let name = format!("{} · {}", entry.id, sprite_name(entry.name));
+                            if creator::option(
+                                ui,
+                                &name,
+                                Some(entry.id) == selected_id,
+                                creator::Mark::Sprite(texture),
+                            )
+                            .on_hover_text(name)
+                            .clicked()
+                            {
+                                blip.sprite = Sprite::Id(entry.id);
+                                self.dirty = true;
+                                ui.close();
+                            }
+                        }
+                    });
                 });
-                ui.weak("Set Z to the in-game elevation.");
-                if ui.selectable_label(self.moving, "Move on map").clicked() {
-                    self.moving = !self.moving;
-                }
-                ui.separator();
 
                 ui.horizontal(|ui| {
                     ui.label("Color");
-                    let current = self.colors.iter().find(|(id, _, _)| *id == blip.color);
-                    swatch(ui, current.map_or(Color32::WHITE, |(_, _, color)| *color));
-                    let selected = current.map_or_else(
-                        || blip.color.to_string(),
-                        |(id, name, _)| format!("{id}  {name}"),
-                    );
-                    egui::ComboBox::from_id_salt("blip_color")
-                        .selected_text(selected)
-                        .height(240.0)
-                        .show_ui(ui, |ui| {
+                    swatch(ui, tint);
+                });
+                creator::dropdown(ui, &color_title, |ui| {
+                    egui::ScrollArea::vertical()
+                        .max_height(230.0)
+                        .show(ui, |ui| {
                             for (id, name, color) in &self.colors {
-                                ui.horizontal(|ui| {
-                                    swatch(ui, *color);
-                                    self.dirty |= ui
-                                        .selectable_value(
-                                            &mut blip.color,
-                                            *id,
-                                            format!("{id}  {name}"),
-                                        )
-                                        .changed();
-                                });
+                                if creator::option(
+                                    ui,
+                                    format!("{id} · {name}"),
+                                    blip.color == *id,
+                                    creator::Mark::Color(*color),
+                                )
+                                .clicked()
+                                {
+                                    self.dirty |= blip.color != *id;
+                                    blip.color = *id;
+                                    ui.close();
+                                }
                             }
                         });
                 });
+
                 ui.horizontal(|ui| {
                     ui.label("Scale");
                     self.dirty |= ui
-                        .add(
+                        .add_sized(
+                            [74.0, 27.0],
                             egui::DragValue::new(&mut blip.scale)
                                 .speed(0.02)
                                 .max_decimals(3),
                         )
                         .changed();
-                    self.dirty |= ui.checkbox(&mut blip.short_range, "Short range").changed();
+                    self.dirty |= ui
+                        .checkbox(&mut blip.short_range, "Short range")
+                        .on_hover_text("Show on the minimap when nearby")
+                        .changed();
                 });
-                ui.separator();
 
-                let selected_id = blip.sprite.resolve().ok();
-                let selected = self
-                    .sprites
-                    .iter()
-                    .find(|entry| Some(entry.id) == selected_id);
+                ui.separator();
                 ui.horizontal(|ui| {
-                    ui.label("Icon");
-                    if let Some(entry) = selected {
-                        sprite_image(ui, &mut self.images, entry.image_url);
-                        ui.strong(format!("{}  {}", entry.id, sprite_name(entry.name)));
-                    } else {
-                        ui.weak("Choose an icon");
-                    }
-                });
-                ui.add(
-                    egui::TextEdit::singleline(&mut self.query)
-                        .hint_text("Search icons by name or ID")
-                        .desired_width(f32::INFINITY),
-                );
-                let matches: Vec<_> = catalog::search(&self.query).collect();
-                if matches.is_empty() {
-                    ui.weak("No matching icons");
-                }
-                egui::ScrollArea::vertical()
-                    .id_salt(("sprites", &self.query))
-                    .max_height(190.0)
-                    .show_rows(ui, 25.0, matches.len(), |ui, rows| {
-                        for sprite in &matches[rows] {
-                            ui.horizontal(|ui| {
-                                sprite_image(ui, &mut self.images, sprite.image_url);
-                                let name = format!("{}  {}", sprite.id, sprite_name(sprite.name));
-                                if ui
-                                    .selectable_label(Some(sprite.id) == selected_id, name)
-                                    .clicked()
-                                {
-                                    blip.sprite = Sprite::Id(sprite.id);
-                                    self.dirty = true;
-                                }
-                            });
+                    ui.label("Coordinates");
+                    ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                        if ui
+                            .selectable_label(
+                                self.moving,
+                                if self.moving {
+                                    "Cancel move"
+                                } else {
+                                    "Move on map"
+                                },
+                            )
+                            .clicked()
+                        {
+                            self.moving = !self.moving;
                         }
                     });
+                });
+                ui.horizontal(|ui| {
+                    let width = (ui.available_width() - 2.0 * ui.spacing().item_spacing.x) / 3.0;
+                    for (axis, coordinate) in ["X", "Y", "Z"].into_iter().zip(&mut blip.coords) {
+                        let field = ui.add_sized(
+                            [width, 28.0],
+                            egui::DragValue::new(coordinate)
+                                .speed(0.1)
+                                .max_decimals(3)
+                                .prefix(format!("{axis} ")),
+                        );
+                        self.dirty |= field.changed();
+                        if axis == "Z" {
+                            field.on_hover_text("Enter the in-game elevation");
+                        }
+                    }
+                });
                 ui.separator();
-                if ui.button("Remove blip").clicked() {
+                let (copy, remove) = ui
+                    .horizontal(|ui| {
+                        let copy = ui.button("Copy Lua").clicked();
+                        let remove = ui
+                            .with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                                ui.button("Remove blip").clicked()
+                            })
+                            .inner;
+                        (copy, remove)
+                    })
+                    .inner;
+                if copy {
+                    let result = creator::Format::Lua.render(blip).map(|code| {
+                        ui.ctx().copy_text(code);
+                        "Copied blip Lua".to_owned()
+                    });
+                    self.report(result);
+                }
+                if remove {
                     self.config.blips.remove(index);
-                    self.selected = None;
+                    self.selected = (!self.config.blips.is_empty())
+                        .then(|| index.min(self.config.blips.len() - 1));
                     self.moving = false;
+                    self.code_open = false;
                     self.dirty = true;
                 }
             });
@@ -513,13 +613,23 @@ impl eframe::App for Editor {
         });
         egui::SidePanel::left("blips")
             .resizable(false)
-            .exact_width(164.0)
+            .exact_width(178.0)
             .show(ctx, |ui| self.list(ui));
         egui::SidePanel::right("inspector")
             .resizable(false)
-            .exact_width(300.0)
+            .exact_width(324.0)
             .show(ctx, |ui| self.inspector(ui));
         egui::CentralPanel::default().show(ctx, |ui| self.map(ui));
+        if self.code_open
+            && let Some(index) = self.selected
+        {
+            let (closed, copied) =
+                creator::code_dialog(ctx, &self.config.blips[index], &mut self.format);
+            self.code_open = !closed;
+            if copied {
+                self.report(Ok("Copied blip code".into()));
+            }
+        }
     }
 }
 
@@ -555,12 +665,4 @@ fn swatch(ui: &mut egui::Ui, color: Color32) {
 
 fn sprite_name(name: &str) -> String {
     name.trim_start_matches("radar_").replace('_', " ")
-}
-
-fn sprite_image(ui: &mut egui::Ui, images: &mut Images, url: &'static str) {
-    let (rect, _) = ui.allocate_exact_size(vec2(19.0, 19.0), egui::Sense::hover());
-    if let Some(texture) = images.texture(ui.ctx(), url, false) {
-        let uv = egui::Rect::from_min_max(egui::Pos2::ZERO, egui::pos2(1.0, 1.0));
-        ui.painter().image(texture.id(), rect, uv, Color32::WHITE);
-    }
 }
